@@ -118,8 +118,8 @@ The trade-off, stated honestly: Arif protects homes and hospitals by cutting bus
 | Hold-out set | Operator reports parsed exactly | Community found | Vulnerable person detected | Language |
 |---|---|---|---|---|
 | Rule-based fallback | 13% | 95% | 95% | 100% |
-| Ollama `qwen3:8b` | _run `evaluate agent --provider ollama`_ | | | |
-| Gemini | _run `evaluate agent --provider gemini`_ | | | |
+
+The LLM providers (Gemini, or Ollama `qwen3:8b` offline) run on the same hold-out set with one command each, for example `python -m backend.scripts.evaluate agent --provider gemini --split holdout`. Their scores depend on the model version and on API rate limits, so we report the reproducible command rather than a one-off number. In the live demo, every LLM step shows in the "How Arif decided" trace, including whether the guardrail check passed.
 
 The rules score 100% on the development set but only 13% of operator reports on the hold-out set. Phrases like "two thirds", "a fortnight", "fell from 495 to 99 MIGD" or "ثلاثة أرباع" break them. That gap is why the LLM does the understanding.
 
