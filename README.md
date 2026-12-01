@@ -63,6 +63,10 @@ Who is affected: every Dubai resident, and above all people who cannot cope with
 | API (FastAPI), which also serves the UI | `backend/app/main.py` |
 | One-screen UI (React, Leaflet, Recharts) | `frontend/src` |
 
+**Case study (DEWA portal → "Case study").** A guided incident for 2 March 2026, built on the real strike date with hypothetical plant damage. The alert is editable, so anyone can type their own crisis. Arif reads it live with the LLM, assesses it, compares three plans, proposes tanker runs (shown moving on the map), has the LLM draft the bilingual public notice (checked by the guardrail), re-plans when repairs slip on day 3, and flags a dialysis household from a public message. A person approves every step, and each step shows "How Arif decided", including the live trace: which model read or wrote, which tools ran and whether the check passed.
+
+**Portals:** a landing page, a DEWA operator portal and a resident portal (English and Arabic). Each has a "How to use" pop-up. The prototype login stores no passwords; a real deployment would use DEWA single sign-on and UAE Pass.
+
 **The screen:**
 - **Three numbers at the top:** what happens with no plan, what Arif gives each person, and hospital supply.
 - **Live map:** a real satellite map of Dubai (switchable to a dark street map) with one point per community, at its official centroid and sized by population. Points light up when that community's water is flowing, hour by hour. A panel shows where Dubai's water goes today (homes, business and government, hospitals) against DEWA's normal split.
@@ -121,7 +125,7 @@ The rules score 100% on the development set but only 13% of operator reports on 
 
 **3. Guardrail.** Unit tests feed the agent a fake LLM that invents a time and an amount. The guardrail catches both, and the reply is replaced by the plan's template. The evaluation also counts how many real LLM replies passed or were blocked.
 
-**4. Unit tests (23).** They cover the real-data load, community lookup in English and Arabic, hospital protection, the storage floor, the overrun case, priority needs, the rotation schedule, the parsers, the loss arithmetic, operator questions, the guardrail, the full agent pipeline and the API.
+**4. Unit tests (25).** They cover the real-data load, community lookup in English and Arabic, hospital protection, the storage floor, the overrun case, priority needs, the rotation schedule, the parsers, the loss arithmetic, operator questions (an area question never re-plans the city), the guardrail, the full agent pipeline, the LLM-written public notice and the API.
 
 ### Limits
 - Home water is split evenly per resident (DEWA's residential total ÷ population), and business water is handled city-wide. Real deployment would use DEWA's per-community meter data.
@@ -146,7 +150,7 @@ The rules score 100% on the development set but only 13% of operator reports on 
 | 220–300 L per bed per day | Hospital reserve | WHO guidance for health-care facilities |
 | Hospital names and locations (20 major hospitals) | Map markers | Public hospital information |
 | Qwen3 8B via Ollama | Local LLM | Apache 2.0 (Qwen); Ollama MIT |
-| Google Gemini API | Optional cloud LLM | Google API terms; key kept in `.env`, never committed |
+| Google Gemini API (`gemini-flash-latest`) | Optional cloud LLM | Google API terms; key kept in `.env`, never committed |
 | SciPy (HiGHS) | Linear program | BSD-3 (HiGHS MIT) |
 | NumPy | Arrays | BSD-3 |
 | Shapely | Map build script | BSD-3 |

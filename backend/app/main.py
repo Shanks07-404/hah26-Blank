@@ -47,6 +47,11 @@ class TextIn(BaseModel):
     community: str | None = Field(None, max_length=5)
 
 
+class NoticeIn(BaseModel):
+    community: str = Field(..., min_length=1, max_length=5)
+    day: int = Field(0, ge=0, le=60)
+
+
 class ProviderIn(BaseModel):
     provider: str = Field(..., pattern="^(ollama|gemini|none)$")
 
@@ -82,6 +87,14 @@ def post_operator(m: TextIn):
 def post_resident(m: TextIn):
     r = desk.resident(m.text, m.day, m.community)
     return {**r, "state": desk.state()}
+
+
+@app.post("/api/notice")
+def post_notice(m: NoticeIn):
+    try:
+        return desk.notice(m.community, m.day)
+    except (KeyError, IndexError):
+        raise HTTPException(404, "no such community or day")
 
 
 @app.post("/api/needs/{nid}/{decision}")

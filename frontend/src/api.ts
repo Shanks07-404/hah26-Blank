@@ -106,6 +106,8 @@ export const api = {
   need: (id: string, decision: 'approve' | 'reject') =>
     post(`/api/needs/${id}/${decision}`, {}).then((r) => j<{ need: Need; lpcd_before: number; lpcd_after: number; state: DeskState; plan: Plan }>(r)),
   llm: (provider: string) => post('/api/llm', { provider }).then((r) => j<DeskState>(r)),
+  notice: (community: string, day: number) =>
+    post('/api/notice', { community, day }).then((r) => j<{ en: string; ar: string; mode_en: string; mode_ar: string; trace: TraceStep[] }>(r)),
 }
 
 export const fmt = (n: number, d = 0) => n.toLocaleString('en-US', { maximumFractionDigits: d, minimumFractionDigits: d })

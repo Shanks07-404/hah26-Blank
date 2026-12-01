@@ -148,3 +148,35 @@ def test_operator_questions_are_answered_from_the_plan():
     assert "of 224" in r["reply"] and "03:00" in r["reply"]
     r = d.operator("is Mirdif getting water at 9pm?", 1, 18)
     assert r["community"] == "251" and "21:00" in r["reply"]
+
+
+class MisreadingLLM(FakeLLM):
+    """Simulates the small model mistaking a question about one area for an outage report."""
+    def json(self, system, user, schema):
+        if "operator" in system:
+            return {"intent": "crisis_report", "place": "springs 1", "hour": None, "percent": None,
+                    "percent_means": None, "fully_offline": True, "announced_days": None, "reserve": None, "season": None}
+        return super().json(system, user, schema)
+
+
+def test_area_question_never_replans_the_city():
+    d = ArifDesk("none")
+    d.operator("Jebel Ali down to 20% for 6 days")
+    before = d.plan["crisis"]["loss"]
+    d.llm = MisreadingLLM("ok")
+    r = d.operator("what happened to springs 1 the water is not there?", 0, 18)
+    assert d.plan["crisis"]["loss"] == before and r["plan"] is None
+    assert r["community"] == "394"
+
+
+def test_public_notice_is_written_by_the_llm_and_checked():
+    d = ArifDesk("none")
+    win = d.plan["days"][0]["windows"]["241"][0]
+    lit = round(d.plan["days"][0]["lpcd"])
+    d.llm = FakeLLM(f"DEWA water notice for Al Nahda Second: water today {win}, {lit} L per person.")
+    r = d.notice("241", 0)
+    assert r["mode_en"] == "llm" and r["mode_ar"] == "llm"
+    assert all(s["ok"] for s in r["trace"] if s["step"] == "check")
+    d.llm = FakeLLM("DEWA water notice: water at 03:00-04:00, 999 L each.")   # invented facts
+    r = d.notice("241", 0)
+    assert r["mode_en"] == "template" and win in r["en"] and "999" not in r["en"]

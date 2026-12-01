@@ -119,7 +119,7 @@ class Gemini:
     def _gen(self, system: str, user: str, schema: dict | None) -> str:
         if not self.key:
             raise LLMError("GEMINI_API_KEY is not set")
-        cfg = {"temperature": 0}
+        cfg = {}   # Gemini 3.x deprecates sampling parameters; defaults are used
         if schema is not None:
             cfg["responseMimeType"] = "application/json"
             cfg["responseSchema"] = _gemini_schema(schema)

@@ -2,11 +2,12 @@ const DEWA = {
   title: 'How to use the DEWA operator portal',
   steps: [
     ['Report the crisis', 'In the chat, type what happened in plain words, e.g. "Jebel Ali is down to 20% for about 6 days, no reserve". Arif builds a plan for all 224 communities in seconds. You can also use the example buttons.'],
-    ['Read the three numbers', 'Top row: what happens with no plan, what Arif gives every resident per day, and hospital supply. The UAE emergency targets are 91 L (emergency) and 30 L (extreme) per person per day.'],
+    ['Read the three numbers', 'Top row: what happens with no plan, what Arif gives every person per day, and hospital supply. The UAE emergency targets are 91 L (emergency) and 30 L (extreme) per person per day.'],
     ['Watch the rotation', 'Press ▶ Play on the map. Teal points have water this hour, dark points are waiting for their turn. Pick a day at the top of the map. Click a point to see that community\'s hours.'],
     ['Ask Arif about any area', 'Ask "Community 365 is waiting for water, check that", "Why is JLT waiting?" or "Which areas have water right now?". Answers use the day and hour shown on the map.'],
-    ['Approve priority households', 'When residents report dialysis, babies or bedridden relatives, they appear under Priority households. Approve to protect them: the plan re-optimises immediately.'],
+    ['Approve priority households', 'Households that report dialysis patients, babies or bedridden relatives appear under Priority households. Approve to protect them: the plan re-optimises immediately.'],
     ['Test surprises', 'In "What if…", make repairs take longer than announced, switch summer/average demand or the strategic reserve, and compare Arif with an equal cut and no plan.'],
+    ['Run the case study', 'Press "Case study" in the header for a guided incident: Arif assesses, proposes, dispatches tankers and drafts the public notice, and you approve each step.'],
     ['Check the AI', 'Every reply has "How Arif worked": what the AI understood, which tools ran, and the check that every time and litre figure matches the plan.'],
   ],
 }

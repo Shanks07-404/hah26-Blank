@@ -13,13 +13,14 @@ interface Props {
   onSelect: (id: string) => void
   focus?: string | null
   height?: string
+  trucks?: { from: [number, number]; to: [number, number]; label: string }[]   // [lon, lat]
 }
 
 const L_PER_MIG = 4546090
 const ON = '#3cc8bd'
 const OFF = '#252c62'
 
-export default function RealMap({ city, plan, day, hour, selected, onSelect, focus, height }: Props) {
+export default function RealMap({ city, plan, day, hour, selected, onSelect, focus, height, trucks }: Props) {
   const el = useRef<HTMLDivElement>(null)
   const map = useRef<L.Map | null>(null)
   const markers = useRef<Record<string, L.CircleMarker>>({})
@@ -104,6 +105,35 @@ export default function RealMap({ city, plan, day, hour, selected, onSelect, foc
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [city])
 
+  // water tankers: dashed route + a truck moving along it
+  useEffect(() => {
+    const m = map.current
+    if (!m || !trucks || trucks.length === 0) return
+    const g = L.layerGroup().addTo(m)
+    const icon = L.divIcon({
+      className: '',
+      html: '<div style="width:26px;height:18px;border-radius:5px;background:#e9a23b;border:2px solid #0d1233;display:grid;place-items:center;font-size:11px;color:#0d1233;font-weight:800;box-shadow:0 0 10px rgba(233,162,59,.8)">W</div>',
+      iconSize: [26, 18], iconAnchor: [13, 9],
+    })
+    const movers = trucks.map((t, i) => {
+      const a = L.latLng(t.from[1], t.from[0]), b = L.latLng(t.to[1], t.to[0])
+      L.polyline([a, b], { color: '#e9a23b', weight: 2.5, dashArray: '6 8', opacity: 0.9 }).addTo(g)
+      L.circleMarker(b, { radius: 7, color: '#e9a23b', weight: 2, fillOpacity: 0 }).bindTooltip(t.label).addTo(g)
+      const mk = L.marker(a, { icon, zIndexOffset: 2000 }).bindTooltip(t.label).addTo(g)
+      return { a, b, mk, off: i * 0.17 }
+    })
+    let raf = 0
+    const tick = (now: number) => {
+      movers.forEach(({ a, b, mk, off }) => {
+        const f = ((now / 6000) + off) % 1
+        mk.setLatLng([a.lat + (b.lat - a.lat) * f, a.lng + (b.lng - a.lng) * f])
+      })
+      raf = requestAnimationFrame(tick)
+    }
+    raf = requestAnimationFrame(tick)
+    return () => { cancelAnimationFrame(raf); g.remove() }
+  }, [trucks])
+
   // restyle on every hour / day / plan change
   useEffect(() => {
     const d = plan.days[day]
@@ -120,7 +150,7 @@ export default function RealMap({ city, plan, day, hour, selected, onSelect, foc
       const normalMl = (c.population * plan.normal_lpcd) / 1e6
       mk.bindTooltip(
         `<b>${c.name_en}</b> · <span dir="rtl">${c.name_ar}</span><br/>` +
-        `${fmt(c.population)} residents · ${share.toFixed(2)}% of Dubai's home water<br/>` +
+        `${fmt(c.population)} people · ${share.toFixed(2)}% of Dubai's home water<br/>` +
         `Water today: <b>${(d.windows[c.id] || []).join(', ')}</b><br/>` +
         `${fmt(d.lpcd)} L/person · ${fmt(todayMl, 1)} of ${fmt(normalMl, 1)} million L/day normally`,
         { direction: 'top', sticky: true },

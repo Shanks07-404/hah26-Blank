@@ -118,9 +118,18 @@ Copy every time (HH:MM) and litre figure exactly. Explain the reason when FACTS 
 
 BRIEF_SYSTEM = """You are Arif (عريف), the AI water keeper advising Dubai's emergency operator.
 Write a short briefing (3 to 5 sentences, English) using ONLY the numbers in FACTS. Copy every number exactly. Mention:
-what the plan gives each resident today, that hospitals stay at 100%, what would happen with no plan, and the safety margin.
+what the plan gives each person today, that hospitals stay at 100%, what would happen with no plan, and the safety margin.
 Do not invent any number."""
 
+
+NOTICE_SYSTEM = """You are Arif (عريف), drafting an official DEWA public water notice for one Dubai community during a desalination emergency.
+Write the notice in {lang_name}, 3 to 4 short sentences, using ONLY the facts in FACTS.
+- Start with "{opener}" followed by the community name.
+- State the cause in a few words, then today's water times and the allowance per person.
+- Copy every time (HH:MM-HH:MM) and litre figure exactly as in FACTS. Never invent a time, amount or date.
+- Tell people to fill the building tank during their window and to use water for drinking, cooking and hygiene first.
+- If FACTS lists hospitals on continuous supply, say hospitals stay on continuous supply.
+- Calm, plain, official. No emojis, no markdown, no mention of JSON or rules."""
 
 # ------------------------------------------------------------------ helpers
 def _lang(text: str) -> str:
@@ -467,7 +476,7 @@ class ArifDesk:
     def brief_template(f: dict) -> str:
         dry = f["no_plan_taps_run_dry_on_day"]
         return (f"Plan ready for a {f['capacity_lost_pct']}% loss lasting about {f['announced_outage_days']} days "
-                f"(reserve {f['strategic_reserve']}). Every resident gets {f['arif_today_litres_per_person']} L today, "
+                f"(reserve {f['strategic_reserve']}). Every person gets {f['arif_today_litres_per_person']} L today, "
                 f"never less than {f['arif_lowest_day_litres_per_person']} L/day, and hospitals stay at "
                 f"{f['hospitals_supply_pct']}%. With no plan, "
                 + (f"taps run dry on day {dry} and hospitals fall to {f['no_plan_hospitals_lowest_pct']}%. "
@@ -552,6 +561,44 @@ class ArifDesk:
             s += (f" I have registered your household ({f['registered_need']['type']}) and sent it to the operator "
                   f"for approval, reference {f['registered_need']['reference']}.")
         return s + " Fill your building tank during your window."
+
+    # -------------------------------------------------- public notice (case study)
+    def notice(self, cid: str, day: int = 0) -> dict:
+        """Draft a bilingual public notice for one community. The LLM writes it from the plan's facts;
+        the guardrail checks every time and litre figure, and the code template replaces it if anything is off."""
+        out, trace = {}, []
+        for lang, name, opener in (("en", "English", "DEWA water notice for"), ("ar", "Arabic", "إشعار من هيئة كهرباء ومياه دبي لمنطقة")):
+            facts = self.resident_facts(cid, day, lang, None)
+            facts["cause"] = ("damage at the Jebel Ali desalination plants" if lang == "en"
+                              else "أضرار في محطات تحلية المياه في جبل علي")
+            sub = []
+            text, mode = self._write(NOTICE_SYSTEM.format(lang_name=name, opener=opener), facts,
+                                     self.notice_template(facts, lang), sub)
+            for t in sub:
+                t["lang"] = lang
+            trace += sub
+            out[lang] = text
+            out[f"mode_{lang}"] = mode
+        return {**out, "trace": trace, "community": cid, "day": day}
+
+    @staticmethod
+    def notice_template(f: dict, lang: str) -> str:
+        w = f["water_windows_today"]
+        if lang == "ar":
+            when = "إمداد طبيعي طوال اليوم" if isinstance(w, str) else "، ".join(w)
+            s = (f"إشعار من هيئة كهرباء ومياه دبي لمنطقة {f['community']}: بسبب أضرار في محطات التحلية في جبل علي، توزَّع المياه بالدور. "
+                 f"موعد المياه اليوم: {when}. الحصة: {f['litres_per_person_today']} لتر للشخص. "
+                 "املأ خزان المبنى خلال موعدك واستخدم المياه للشرب والطبخ والنظافة أولاً.")
+            if f.get("hospitals_in_area_on_continuous_supply"):
+                s += " المستشفيات على إمداد مستمر."
+            return s
+        when = "normal supply all day" if isinstance(w, str) else ", ".join(w)
+        s = (f"DEWA water notice for {f['community']}: because of damage at the Jebel Ali desalination plants, water is shared by turns. "
+             f"Your water today: {when}. Allowance: {f['litres_per_person_today']} L per person. "
+             "Fill your building tank during your window and use water for drinking, cooking and hygiene first.")
+        if f.get("hospitals_in_area_on_continuous_supply"):
+            s += " Hospitals stay on continuous supply."
+        return s
 
     def _clarify(self, cands: list[str], lang: str, trace: list) -> dict:
         names = [city.by_id()[c]["name_ar" if lang == "ar" else "name_en"] for c in cands[:5]]

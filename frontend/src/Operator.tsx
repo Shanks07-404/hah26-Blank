@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { CartesianGrid, Legend, Line, LineChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import Chat, { type Msg } from './components/Chat'
 import Help from './components/Help'
+import IncidentRoom from './components/IncidentRoom'
 import RealMap from './components/RealMap'
 import { api, fmt, POLICY_COLOR, POLICY_LABEL, type City, type DeskState, type Plan, type Policy } from './api'
 
@@ -18,6 +19,7 @@ export default function Operator({ user, onLogout }: { user: string; onLogout: (
   const [busy, setBusy] = useState(false)
   const [bootError, setBootError] = useState<string | null>(null)
   const [toast, setToast] = useState<string | null>(null)
+  const [caseOpen, setCaseOpen] = useState(false)
   const [help, setHelp] = useState(() => { try { return !localStorage.getItem('arif_help_dewa') } catch { return true } })
 
   useEffect(() => {
@@ -101,6 +103,7 @@ export default function Operator({ user, onLogout }: { user: string; onLogout: (
             </span>
             {!desk.llm.ok && <button className="px-2 py-1 rounded border border-slate-600 text-slate-300 cursor-pointer" onClick={async () => setDesk((await api.state()))}>Re-check</button>}
             <span className="px-2 py-1 rounded border border-sky-500/40 text-sky-300">Real data · crisis simulated</span>
+            <button className="px-3 py-1 rounded bg-amber-400 text-[#0d1233] font-bold cursor-pointer" onClick={() => setCaseOpen(true)}>Case study</button>
             <button className="px-2 py-1 rounded border border-slate-600 text-slate-200 cursor-pointer" onClick={() => setHelp(true)}>? How to use</button>
             <span className="text-slate-400">{user}</span>
             <button className="px-2 py-1 rounded bg-slate-800 text-slate-200 cursor-pointer" onClick={onLogout}>Log out</button>
@@ -157,7 +160,7 @@ export default function Operator({ user, onLogout }: { user: string; onLogout: (
             {sel && (
               <div className="mt-3 rounded-xl bg-slate-950/70 border border-slate-800 p-3 grid sm:grid-cols-3 gap-2 text-sm">
                 <div><div className="text-slate-100 font-semibold">{sel.name_en}</div><div className="text-slate-400" dir="rtl">{sel.name_ar}</div>
-                  <div className="text-xs text-slate-500">{fmt(sel.population)} residents · community {sel.id}</div></div>
+                  <div className="text-xs text-slate-500">{fmt(sel.population)} people · community {sel.id}</div></div>
                 <div><div className="text-xs text-slate-400">Water today (day {day + 1})</div>
                   <div className="text-teal-300 font-semibold">{plan.days[day].windows[sel.id].join(', ')}</div>
                   <div className="text-xs text-slate-400">{fmt(plan.days[day].lpcd)} L per person · {fmt(sel.population * plan.days[day].lpcd / 1e6, 1)} million L for the area</div>
@@ -170,10 +173,10 @@ export default function Operator({ user, onLogout }: { user: string; onLogout: (
 
           {/* ------------------------------------------------ chat + needs */}
           <div className="col-span-12 lg:col-span-5 space-y-4">
-            <div className="panel"><Chat role={role} setRole={setRole} messages={msgs} busy={busy} onSend={send} /></div>
+            <div className="panel"><Chat role="operator" setRole={setRole} lockRole messages={msgs} busy={busy} onSend={send} /></div>
             <div className="panel">
-              <h2 className="panel-title">Priority households (from resident messages)</h2>
-              {desk.needs.length === 0 && <div className="text-sm text-slate-500">None yet. When a resident mentions dialysis, a baby or a bedridden relative, Arif flags it here.</div>}
+              <h2 className="panel-title">Priority households awaiting approval</h2>
+              {desk.needs.length === 0 && <div className="text-sm text-slate-500">None yet. When someone reports a dialysis patient, a baby or a bedridden relative through the public portal, Arif flags the household here.</div>}
               <div className="space-y-2">
                 {desk.needs.map((n) => (
                   <div key={n.id} className="flex items-center gap-2 text-sm rounded-lg bg-slate-950/60 border border-slate-800 px-3 py-2">
@@ -247,10 +250,11 @@ export default function Operator({ user, onLogout }: { user: string; onLogout: (
           <summary className="cursor-pointer text-slate-300">Data sources and assumptions</summary>
           <ul className="mt-2 space-y-1">
             {city.sources.map((s) => <li key={s.what}><span className="text-slate-200">{s.what}</span> - {s.source}</li>)}
-            <li className="text-amber-300/80">Assumptions: home water split evenly per resident (DEWA residential total ÷ population); reservoirs 90% full at the start; pipes carry up to 2x average flow when a community's valves are open; hospital supply is ring-fenced; Arif plans for 1.5x the announced outage. Community shapes are approximated from official centroids. The crisis itself is a simulation.</li>
+            <li className="text-amber-300/80">Assumptions: home water split evenly per person (DEWA residential total ÷ population); reservoirs 90% full at the start; pipes carry up to 2x average flow when a community's valves are open; hospital supply is ring-fenced; Arif plans for 1.5x the announced outage. Community shapes are approximated from official centroids. The crisis itself is a simulation.</li>
           </ul>
         </details>
       </main>
+      {caseOpen && <IncidentRoom city={city} plan={plan} onPlan={(p, d) => { setPlan(p); if (d) setDesk(d) }} onClose={() => setCaseOpen(false)} />}
       {help && <Help kind="dewa" onClose={() => { setHelp(false); try { localStorage.setItem('arif_help_dewa', '1') } catch { /* ignore */ } }} />}
       {toast && <div className="fixed bottom-5 left-1/2 -translate-x-1/2 bg-emerald-500 text-slate-950 font-medium rounded-xl px-4 py-2 shadow-xl text-sm">{toast}</div>}
     </div>
