@@ -165,9 +165,7 @@ The rules score 100% on the development set but only 13% of operator reports on 
 
 | Member | Role |
 |---|---|
-| Vrushank Tipnis | _role_ |
-| _name_ | _role_ |
-| _name_ | _role_ |
+| Vrushank Tipnis | Full-Stack|
 
 ---
 
