@@ -1,0 +1,486 @@
+{
+ "operator": [
+  {
+   "text": "Jebel Ali is down to 20% after the strike. Repairs should take about 6 days. No strategic reserve.",
+   "loss_pct": 80,
+   "announced_days": 6
+  },
+  {
+   "text": "Jebel Ali fully offline for a week, it is July, reserve available.",
+   "loss_pct": 100,
+   "announced_days": 7
+  },
+  {
+   "text": "We lost 50% of desalination capacity, expected 4 days.",
+   "loss_pct": 50,
+   "announced_days": 4
+  },
+  {
+   "text": "Red tide clogged the intakes, plants running at 60% for the next 10 days.",
+   "loss_pct": 40,
+   "announced_days": 10
+  },
+  {
+   "text": "Total shutdown of Jebel Ali complex for 3 days.",
+   "loss_pct": 100,
+   "announced_days": 3
+  },
+  {
+   "text": "Oil spill near the intakes. 70 percent of production lost, maybe 5 days.",
+   "loss_pct": 70,
+   "announced_days": 5
+  },
+  {
+   "text": "Drone strike: capacity cut by 30% for 2 days",
+   "loss_pct": 30,
+   "announced_days": 2
+  },
+  {
+   "text": "Jebel Ali out of service. Engineers say 14 days. Summer peak.",
+   "loss_pct": 100,
+   "announced_days": 14
+  },
+  {
+   "text": "Production is down to half for 8 days, the aquifer reserve is available",
+   "loss_pct": 50,
+   "announced_days": 8
+  },
+  {
+   "text": "محطة جبل علي متوقفة بالكامل لمدة 5 أيام",
+   "loss_pct": 100,
+   "announced_days": 5
+  },
+  {
+   "text": "فقدنا 60% من قدرة التحلية لمدة أسبوع",
+   "loss_pct": 60,
+   "announced_days": 7
+  },
+  {
+   "text": "We are at 10% capacity, repair time 9 days, no reserve",
+   "loss_pct": 90,
+   "announced_days": 9
+  },
+  {
+   "text": "Lost 85% of output for 6 days during winter",
+   "loss_pct": 85,
+   "announced_days": 6
+  },
+  {
+   "text": "Cyber attack took the plant's control systems offline for 4 days",
+   "loss_pct": 100,
+   "announced_days": 4
+  },
+  {
+   "text": "Partial outage: 25% of capacity lost for 12 days",
+   "loss_pct": 25,
+   "announced_days": 12
+  },
+  {
+   "text": "Jebel Ali running at only 35% for about 7 days",
+   "loss_pct": 65,
+   "announced_days": 7
+  },
+  {
+   "text": "Two units tripped, we lost 40% for 3 days",
+   "loss_pct": 40,
+   "announced_days": 3
+  },
+  {
+   "text": "The whole desalination complex is down. Estimated repair: 10 days.",
+   "loss_pct": 100,
+   "announced_days": 10
+  },
+  {
+   "text": "تراجع الإنتاج إلى 30% لمدة 6 أيام",
+   "loss_pct": 70,
+   "announced_days": 6
+  },
+  {
+   "text": "Algal bloom: output down 55% for 9 days, reserve not available",
+   "loss_pct": 55,
+   "announced_days": 9
+  }
+ ],
+ "resident": [
+  {
+   "text": "When does water come in Al Karama?",
+   "community": "318",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "I live in Al Nahda Second and my father is on home dialysis. When do we get water?",
+   "community": "241",
+   "need": "home_dialysis",
+   "lang": "en"
+  },
+  {
+   "text": "أنا في الكرامة، متى تصل المياه غداً؟",
+   "community": "318",
+   "need": null,
+   "lang": "ar"
+  },
+  {
+   "text": "How much water do we get in Dubai Marina?",
+   "community": "392",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "عندي طفل رضيع وأسكن في القصيص، متى يأتي الماء؟",
+   "community": "232",
+   "need": "infant",
+   "lang": "ar"
+  },
+  {
+   "text": "Mirdif water timing today please",
+   "community": "251",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "My grandmother is bedridden, we live in Al Barsha First",
+   "community": "373",
+   "need": "elderly_or_bedridden",
+   "lang": "en"
+  },
+  {
+   "text": "We are in JVC, when will the water come?",
+   "community": "681",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "متى تصل المياه إلى مردف؟",
+   "community": "251",
+   "need": null,
+   "lang": "ar"
+  },
+  {
+   "text": "I'm 8 months pregnant, Al Satwa. Is there water today?",
+   "community": "334",
+   "need": "pregnancy",
+   "lang": "en"
+  },
+  {
+   "text": "International City, what time is our water?",
+   "community": "621",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "والدي مريض غسيل كلوي في النهدة الثانية",
+   "community": "241",
+   "need": "home_dialysis",
+   "lang": "ar"
+  },
+  {
+   "text": "Silicon Oasis water schedule tomorrow?",
+   "community": "626",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "Do the hospitals in Umm Hurair Second still have water?",
+   "community": "315",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "كم لتر نحصل عليه في الكرامة؟",
+   "community": "318",
+   "need": null,
+   "lang": "ar"
+  },
+  {
+   "text": "Al Qusais, I have a newborn baby. When is water coming?",
+   "community": "232",
+   "need": "infant",
+   "lang": "en"
+  },
+  {
+   "text": "When is water coming in Al Barsha?",
+   "community": null,
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "Business Bay water hours",
+   "community": "346",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "We live in Al Warqa'a First, my mother is elderly and cannot walk",
+   "community": "421",
+   "need": "elderly_or_bedridden",
+   "lang": "en"
+  },
+  {
+   "text": "متى موعد المياه في الخليج التجاري؟",
+   "community": "346",
+   "need": null,
+   "lang": "ar"
+  },
+  {
+   "text": "Palm Jumeirah - how many litres per person today?",
+   "community": "381",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "Al Rashidiya, my son needs dialysis at home three times a week",
+   "community": "216",
+   "need": "home_dialysis",
+   "lang": "en"
+  },
+  {
+   "text": "هل يوجد ماء اليوم في الطوار الأولى؟",
+   "community": "226",
+   "need": null,
+   "lang": "ar"
+  },
+  {
+   "text": "Discovery Gardens water timing",
+   "community": "591",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "Downtown Dubai, any water today?",
+   "community": "345",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "أسكن في دبي مارينا ومعي جدي كبير السن",
+   "community": "392",
+   "need": "elderly_or_bedridden",
+   "lang": "ar"
+  },
+  {
+   "text": "Al Garhoud - when do we get water tomorrow?",
+   "community": "214",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "Is there water in Hor Al Anz now?",
+   "community": "127",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "My wife is pregnant, we're in Muhaisanah Second",
+   "community": "264",
+   "need": "pregnancy",
+   "lang": "en"
+  },
+  {
+   "text": "متى تصل المياه في جميرا الأولى؟",
+   "community": "332",
+   "need": null,
+   "lang": "ar"
+  }
+ ],
+ "_note": "'operator'/'resident' = development set (the rule-based fallback was tuned on it). 'holdout_*' = written once and never used for tuning.",
+ "holdout_operator": [
+  {
+   "text": "Missile damage at Jebel Ali. We can still produce about a quarter of normal output. Engineers need roughly a fortnight.",
+   "loss_pct": 75,
+   "announced_days": 14
+  },
+  {
+   "text": "Only one desalination train is working, roughly 15% of capacity, for the next five days.",
+   "loss_pct": 85,
+   "announced_days": 5
+  },
+  {
+   "text": "Jebel Ali has lost two thirds of its production; repair estimate is 4 days.",
+   "loss_pct": 67,
+   "announced_days": 4
+  },
+  {
+   "text": "Intakes blocked by jellyfish, output reduced by 45 per cent until Friday (3 days).",
+   "loss_pct": 45,
+   "announced_days": 3
+  },
+  {
+   "text": "Complete blackout at the desal complex, expected back in 72 hours.",
+   "loss_pct": 100,
+   "announced_days": 3
+  },
+  {
+   "text": "Production fell from 495 to 99 MIGD; repairs about 6 days.",
+   "loss_pct": 80,
+   "announced_days": 6
+  },
+  {
+   "text": "Hassyan is fine but Jebel Ali is gone: we lost almost everything, 90%, for ten days.",
+   "loss_pct": 90,
+   "announced_days": 10
+  },
+  {
+   "text": "الإنتاج انخفض بنسبة 40 بالمئة لمدة ثلاثة أيام",
+   "loss_pct": 40,
+   "announced_days": 3
+  },
+  {
+   "text": "توقف ثلاثة أرباع الإنتاج لمدة 8 أيام",
+   "loss_pct": 75,
+   "announced_days": 8
+  },
+  {
+   "text": "Running at 50% of normal for a week and a half",
+   "loss_pct": 50,
+   "announced_days": 10
+  },
+  {
+   "text": "We have lost 100 MIGD out of 495 for 6 days",
+   "loss_pct": 20,
+   "announced_days": 6
+  },
+  {
+   "text": "Pumps damaged; capacity is now 60% of usual. Fix expected within 4 days.",
+   "loss_pct": 40,
+   "announced_days": 4
+  },
+  {
+   "text": "Total loss of desalination. No idea how long, assume 9 days.",
+   "loss_pct": 100,
+   "announced_days": 9
+  },
+  {
+   "text": "Output halved, two weeks",
+   "loss_pct": 50,
+   "announced_days": 14
+  },
+  {
+   "text": "Jebel Ali at 5% for 7 days, no reserve",
+   "loss_pct": 95,
+   "announced_days": 7
+  }
+ ],
+ "holdout_resident": [
+  {
+   "text": "hey, we're in al qusais industrial first, when's the water?",
+   "community": "242",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "My dad does peritoneal dialysis at home, we live in Al Twar Second. What time is water?",
+   "community": "227",
+   "need": "home_dialysis",
+   "lang": "en"
+  },
+  {
+   "text": "شو موعد المي بالقصيص؟",
+   "community": "232",
+   "need": null,
+   "lang": "ar"
+  },
+  {
+   "text": "Oud Metha - is the water on now? I have twins who are 3 months old",
+   "community": "319",
+   "need": "infant",
+   "lang": "en"
+  },
+  {
+   "text": "أمي طريحة الفراش ونسكن في الراشدية",
+   "community": "216",
+   "need": "elderly_or_bedridden",
+   "lang": "ar"
+  },
+  {
+   "text": "Water schedule for Al Mankhool please",
+   "community": "317",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "In Al Jaddaf, what is our allowance?",
+   "community": "326",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "Hi Arif, Jumeira Second here. tomorrow's timing?",
+   "community": "342",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "زوجتي حامل في الشهر السابع، نحن في الورقاء الثالثة",
+   "community": "423",
+   "need": "pregnancy",
+   "lang": "ar"
+  },
+  {
+   "text": "Al Muraqqabat, my father uses an oxygen machine and is very weak",
+   "community": "124",
+   "need": "other_medical",
+   "lang": "en"
+  },
+  {
+   "text": "Port Saeed water today?",
+   "community": "129",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "متى يجي الماي في ند الشبا؟",
+   "community": null,
+   "need": null,
+   "lang": "ar"
+  },
+  {
+   "text": "we live near the Mall of the Emirates in Al Barsha First",
+   "community": "373",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "Mirdiff - my baby is 2 weeks old, when do we get water",
+   "community": "251",
+   "need": "infant",
+   "lang": "en"
+  },
+  {
+   "text": "Is Al Safa Second getting water tonight?",
+   "community": "357",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "كم حصة الفرد في المنخول؟",
+   "community": "317",
+   "need": null,
+   "lang": "ar"
+  },
+  {
+   "text": "Umm Suqeim First, elderly parents both over 80",
+   "community": "356",
+   "need": "elderly_or_bedridden",
+   "lang": "en"
+  },
+  {
+   "text": "Hor Al Anz East - when is it our turn?",
+   "community": "133",
+   "need": null,
+   "lang": "en"
+  },
+  {
+   "text": "Al Hebiah Fourth water please, we have a newborn",
+   "community": "682",
+   "need": "infant",
+   "lang": "en"
+  },
+  {
+   "text": "أسكن في عود ميثاء، متى الماء؟",
+   "community": "319",
+   "need": null,
+   "lang": "ar"
+  }
+ ]
+}

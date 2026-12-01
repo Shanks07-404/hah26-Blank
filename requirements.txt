@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+numpy>=1.26
+scipy>=1.11
+httpx>=0.27
+# only needed to rebuild the community map (backend/scripts/build_data.py)
+shapely>=2.0
+# tests
+pytest>=8.0

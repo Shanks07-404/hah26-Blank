@@ -1,0 +1,5810 @@
+{
+ "n_scenarios": 144,
+ "n_overrun": 96,
+ "aggregate": {
+  "arif": {
+   "scenarios_anyone_below_30L": 10,
+   "scenarios_below_91L": 34,
+   "scenarios_hospitals_cut": 0,
+   "person_days_below_30L_pct": 2.0114942528735633,
+   "mean_lowest_day_lpcd": 131.86670757060836,
+   "mean_lpcd": 153.8359075552766,
+   "mean_lowest_business_pct": 28.671974507552576
+  },
+  "equal_cut": {
+   "scenarios_anyone_below_30L": 24,
+   "scenarios_below_91L": 66,
+   "scenarios_hospitals_cut": 12,
+   "person_days_below_30L_pct": 7.758620689655173,
+   "mean_lowest_day_lpcd": 112.75434500445759,
+   "mean_lpcd": 146.18421618300496,
+   "mean_lowest_business_pct": 42.61404604657198
+  },
+  "no_plan": {
+   "scenarios_anyone_below_30L": 34,
+   "scenarios_below_91L": 84,
+   "scenarios_hospitals_cut": 136,
+   "person_days_below_30L_pct": 18.53448275862069,
+   "mean_lowest_day_lpcd": 92.64794047807565,
+   "mean_lpcd": 146.29234312364818,
+   "mean_lowest_business_pct": 35.04325217135804
+  }
+ },
+ "aggregate_overrun": {
+  "arif": {
+   "scenarios_anyone_below_30L": 10,
+   "mean_lowest_day_lpcd": 117.1962469285417
+  },
+  "equal_cut": {
+   "scenarios_anyone_below_30L": 24,
+   "mean_lowest_day_lpcd": 82.0675726447454
+  },
+  "no_plan": {
+   "scenarios_anyone_below_30L": 24,
+   "mean_lowest_day_lpcd": 82.21561545885857
+  }
+ },
+ "scenarios": [
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 3,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 273.578740999235,
+    "mean_lpcd": 273.57874099923504,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 97.68369651834085,
+    "storage_min_mig": 414.18000000000006
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 277.90809982293666,
+    "mean_lpcd": 277.90809982293666,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 387.3012107451152
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 277.90809982293666,
+    "mean_lpcd": 277.90809982293666,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 387.3012107451152
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 3,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 249.41828431358948,
+    "mean_lpcd": 249.4182843135895,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 84.75731360153122,
+    "storage_min_mig": 414.18
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 277.90809982293666,
+    "mean_lpcd": 277.90809982293666,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 237.3012107451151
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 277.90809982293666,
+    "mean_lpcd": 277.90809982293666,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 237.3012107451151
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 3,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.5026201430247,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 99.99999999999996,
+    "storage_min_mig": 370.86110006262555
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.5026201430247,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 520.8611000626249
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.5026201430247,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 520.8611000626249
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 3,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 245.68948824559726,
+    "mean_lpcd": 245.6894882455973,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 95.78141091990095,
+    "storage_min_mig": 414.1800000000002
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.5026201430247,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 370.861100062625
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.5026201430247,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 370.861100062625
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 6,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 210.87601378010484,
+    "mean_lpcd": 246.77105327511416,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 64.13633967370424,
+    "storage_min_mig": 205.43062500000008
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.6673514221372,
+    "mean_lpcd": 255.60326318499776,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.05160358054953,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004675,
+    "mean_lpcd": 255.62430488907043,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 61.08834631240031,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.088346312400326,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 6,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 186.71555709445929,
+    "mean_lpcd": 222.6105965894686,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 51.20995675689462,
+    "storage_min_mig": 205.43062499999996
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.10772637632112,
+    "mean_lpcd": 227.04363813918167,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.77495994763195,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 227.09162212435663,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 50.821397352333044,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.82139735233304,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 6,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 205.18012263846546,
+    "mean_lpcd": 232.74582383840675,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 70.69861933964225,
+    "storage_min_mig": 187.15546408892016
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.50262014302464,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 85.92220012524973
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.50262014302464,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 85.92220012524973
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 6,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 184.4626366409527,
+    "mean_lpcd": 219.5127908204232,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 57.870662753448435,
+    "storage_min_mig": 205.43062500000008
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.12113379966104,
+    "mean_lpcd": 227.06521080746379,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.88897799148618,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 227.0916221243566,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 55.93477786699103,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.934777866991034,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 9,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 196.69122562523367,
+    "mean_lpcd": 231.35568623460188,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 56.54716180056293,
+    "storage_min_mig": 117.3644824218751
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.6673514221372,
+    "mean_lpcd": 226.95795926404423,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.05160358054953,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004675,
+    "mean_lpcd": 227.00602407606254,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 61.08834631240031,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.088346312400326,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 9,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 172.5307689395881,
+    "mean_lpcd": 207.1952295489563,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 43.62077888375331,
+    "storage_min_mig": 117.36448242187504
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.10772637632112,
+    "mean_lpcd": 198.39833421822814,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.77495994763195,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 198.47334131134878,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 50.821397352333044,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.82139735233304,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 9,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 192.9909101534218,
+    "mean_lpcd": 220.59231319431657,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 63.15124179601537,
+    "storage_min_mig": 109.65464891251327
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.68347245296863,
+    "mean_lpcd": 226.97952379150382,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.20067790063132,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004672,
+    "mean_lpcd": 227.00602407606246,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 67.23473299163567,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.23473299163568,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 3,
+   "actual": 9,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 170.6117252385433,
+    "mean_lpcd": 204.4602654825361,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 49.294386164162624,
+    "storage_min_mig": 117.3644824218751
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.12113379966104,
+    "mean_lpcd": 198.4171851381962,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.88897799148618,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 198.47334131134875,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 55.93477786699103,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.934777866991034,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 7,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 225.99406263531012,
+    "mean_lpcd": 233.96680416013,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 72.22483282596839,
+    "storage_min_mig": 265.85757575757594
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 243.3267043617319,
+    "mean_lpcd": 243.32670436173197,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 87.55653560179154,
+    "storage_min_mig": 53.10000000000059
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004675,
+    "mean_lpcd": 243.35932739778133,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 61.08834631240031,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.088346312400326,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 7,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 201.8336059496646,
+    "mean_lpcd": 209.80634747448445,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 59.29844990915876,
+    "storage_min_mig": 265.8575757575757
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 214.76707931591582,
+    "mean_lpcd": 214.76707931591585,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 77.27989196887394,
+    "storage_min_mig": 53.10000000000048
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 214.82664463306756,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 50.821397352333044,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.82139735233304,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 7,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 222.8166179852947,
+    "mean_lpcd": 230.60169981301786,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 81.61887272699322,
+    "storage_min_mig": 265.85757575757594
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 243.3498241739425,
+    "mean_lpcd": 243.34982417394252,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 96.37516792344657,
+    "storage_min_mig": 53.10000000000048
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 188.4995709263207,
+    "mean_lpcd": 243.35932739778124,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 74.65252076178423,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 74.65252076178425,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 7,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 199.22484196855476,
+    "mean_lpcd": 207.00992379627792,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.01119887263262,
+    "storage_min_mig": 265.8575757575757
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 214.78748552063485,
+    "mean_lpcd": 214.78748552063485,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 85.06346801430142,
+    "storage_min_mig": 53.10000000000048
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 214.8266446330675,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 55.93477786699103,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.934777866991034,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 10,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 200.7973145433013,
+    "mean_lpcd": 225.62230733559196,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 58.74401090552812,
+    "storage_min_mig": 142.85710227272727
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.6673514221372,
+    "mean_lpcd": 221.2288984798535,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.05160358054953,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004675,
+    "mean_lpcd": 221.28236791346094,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 61.08834631240031,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.088346312400326,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 10,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 176.63685785765574,
+    "mean_lpcd": 201.46185064994643,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 45.81762798871849,
+    "storage_min_mig": 142.85710227272722
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.10772637632112,
+    "mean_lpcd": 192.66927343403745,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.77495994763195,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 192.7496851487472,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 50.821397352333044,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.82139735233304,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 10,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 198.21294243929128,
+    "mean_lpcd": 222.4536129362553,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 66.38464586168622,
+    "storage_min_mig": 142.85710227272727
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.68347245296863,
+    "mean_lpcd": 221.24991865765037,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.20067790063132,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004672,
+    "mean_lpcd": 221.2823679134609,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 67.23473299163567,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.23473299163568,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 10,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 174.6211664225513,
+    "mean_lpcd": 198.86183691951535,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 51.77697200732562,
+    "storage_min_mig": 142.85710227272733
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.12113379966104,
+    "mean_lpcd": 192.68758000434272,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.88897799148618,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 192.74968514874718,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 55.93477786699103,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.934777866991034,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 13,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 192.43927438470718,
+    "mean_lpcd": 218.48597583290922,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 54.27227310148863,
+    "storage_min_mig": 90.96627752130684
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.6673514221372,
+    "mean_lpcd": 209.3300799280728,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.05160358054953,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004675,
+    "mean_lpcd": 209.39477434498076,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 61.08834631240031,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.088346312400326,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 13,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 168.2788176990616,
+    "mean_lpcd": 194.32551914726372,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 41.34589018467901,
+    "storage_min_mig": 90.96627752130678
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.10772637632112,
+    "mean_lpcd": 180.77045488225673,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.77495994763195,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 180.86209158026702,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 50.821397352333044,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.82139735233304,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 13,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 190.05163100689518,
+    "mean_lpcd": 215.4852539940784,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.33128423500266,
+    "storage_min_mig": 90.96627752130684
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.68347245296863,
+    "mean_lpcd": 209.34996953349304,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.20067790063132,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004672,
+    "mean_lpcd": 209.39477434498073,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 67.23473299163567,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.23473299163568,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 7,
+   "actual": 13,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 166.4598549901552,
+    "mean_lpcd": 191.89347797733848,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 46.723610380642064,
+    "storage_min_mig": 90.96627752130689
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.12113379966104,
+    "mean_lpcd": 180.78763088018542,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.88897799148618,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 180.86209158026702,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 55.93477786699103,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.934777866991034,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 10,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 215.41968966554904,
+    "mean_lpcd": 221.7920548579745,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 66.56730756099671,
+    "storage_min_mig": 222.1240740740742
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 221.22889847985348,
+    "mean_lpcd": 221.22889847985348,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 79.60505599541895,
+    "storage_min_mig": 53.100000000000364
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004675,
+    "mean_lpcd": 221.28236791346094,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 61.08834631240031,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.088346312400326,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 10,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 191.25923297990343,
+    "mean_lpcd": 197.631598172329,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 53.64092464418711,
+    "storage_min_mig": 222.1240740740741
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 192.66927343403736,
+    "mean_lpcd": 192.6692734340374,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 69.32841236250134,
+    "storage_min_mig": 53.100000000000534
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 192.7496851487472,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 50.821397352333044,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.82139735233304,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 10,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 212.49114103484078,
+    "mean_lpcd": 218.71351564773005,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 75.2254922720447,
+    "storage_min_mig": 222.12407407407443
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 221.24991865765034,
+    "mean_lpcd": 221.2499186576503,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 87.62282091660201,
+    "storage_min_mig": 53.100000000000364
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004672,
+    "mean_lpcd": 221.2823679134609,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 67.23473299163567,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.23473299163568,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 10,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 188.8993650181008,
+    "mean_lpcd": 195.12173963099013,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 60.6178184176841,
+    "storage_min_mig": 222.12407407407414
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 192.68758000434266,
+    "mean_lpcd": 192.68758000434266,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 76.31112100745683,
+    "storage_min_mig": 53.100000000000534
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 192.74968514874718,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 55.93477786699103,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.934777866991034,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 13,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 197.82556693135672,
+    "mean_lpcd": 217.2429852452209,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 57.154059686314085,
+    "storage_min_mig": 124.40703125000005
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.6673514221372,
+    "mean_lpcd": 209.3300799280728,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.05160358054953,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004675,
+    "mean_lpcd": 209.39477434498076,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 61.08834631240031,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.088346312400326,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 13,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 173.66511024571116,
+    "mean_lpcd": 193.08252855957537,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.227676769504455,
+    "storage_min_mig": 124.40703124999999
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.10772637632112,
+    "mean_lpcd": 180.77045488225673,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.77495994763195,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 180.86209158026702,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 50.821397352333044,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.82139735233304,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 13,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 195.3111428188838,
+    "mean_lpcd": 214.27152049900408,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 64.58789506108764,
+    "storage_min_mig": 124.4070312500001
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.68347245296863,
+    "mean_lpcd": 209.34996953349304,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.20067790063132,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004672,
+    "mean_lpcd": 209.39477434498073,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 67.23473299163567,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.23473299163568,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 13,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 171.71936680214384,
+    "mean_lpcd": 190.67974448226414,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 49.98022120672702,
+    "storage_min_mig": 124.4070312500001
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.12113379966104,
+    "mean_lpcd": 180.7876308801854,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.88897799148618,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 180.86209158026702,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 55.93477786699103,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.934777866991034,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 16,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 191.1855683609181,
+    "mean_lpcd": 212.6937059934566,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 53.60151243088272,
+    "storage_min_mig": 83.18265380859378
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.6673514221372,
+    "mean_lpcd": 201.8933183332099,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.05160358054953,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004675,
+    "mean_lpcd": 201.96502836468062,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 61.08834631240031,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.088346312400326,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 16,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 167.02511167527248,
+    "mean_lpcd": 188.53324930781105,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.675129514073085,
+    "storage_min_mig": 83.18265380859378
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.10772637632112,
+    "mean_lpcd": 173.33369328739377,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.77495994763195,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 173.43234559996688,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 50.821397352333044,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 50.82139735233304,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 16,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 188.82743429203578,
+    "mean_lpcd": 209.8293206456797,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 60.57327999100014,
+    "storage_min_mig": 83.1826538085939
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 169.68347245296863,
+    "mean_lpcd": 201.91250133089474,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.20067790063132,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 169.76946245004672,
+    "mean_lpcd": 201.96502836468056,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 67.23473299163567,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.23473299163568,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 0.5,
+   "announced": 10,
+   "actual": 16,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 165.2356582752958,
+    "mean_lpcd": 186.23754462893976,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 45.965606136639536,
+    "storage_min_mig": 83.18265380859384
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 141.12113379966104,
+    "mean_lpcd": 173.35016267758706,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.88897799148618,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 141.236779685333,
+    "mean_lpcd": 173.43234559996688,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 55.93477786699103,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 55.934777866991034,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 3,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 225.74103676165677,
+    "mean_lpcd": 225.7410367616568,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 72.08945834305781,
+    "storage_min_mig": 414.18000000000023
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 277.90809982293666,
+    "mean_lpcd": 277.90809982293666,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 90.3012107451151
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 277.90809982293666,
+    "mean_lpcd": 277.90809982293666,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 90.3012107451151
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 3,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 201.5805800760113,
+    "mean_lpcd": 201.5805800760113,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 59.1630754262482,
+    "storage_min_mig": 414.18000000000006
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 256.43149231132634,
+    "mean_lpcd": 256.4314923113264,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 92.27204693735314,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 213.53905842186802,
+    "mean_lpcd": 256.45175268924714,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 76.83801175925421,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 76.83801175925421,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 3,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 222.56954774919208,
+    "mean_lpcd": 222.5695477491921,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 81.46589054262756,
+    "storage_min_mig": 414.18000000000023
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.5026201430247,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 223.8611000626251
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.5026201430247,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 223.8611000626251
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 3,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 198.97777173245214,
+    "mean_lpcd": 198.97777173245217,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 66.85821668826695,
+    "storage_min_mig": 414.18000000000006
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.5026201430247,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 73.8611000626251
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 252.50262014302467,
+    "mean_lpcd": 252.5026201430247,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 100.0,
+    "storage_min_mig": 73.8611000626251
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 6,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 163.03830954252666,
+    "mean_lpcd": 198.93334903753592,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 38.542101498421204,
+    "storage_min_mig": 205.43062500000016
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.11929383142142,
+    "mean_lpcd": 199.05520559428192,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.70384918737273,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 199.12959301493717,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 40.75978737146712,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.75978737146711,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 6,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 138.8778528568811,
+    "mean_lpcd": 174.77289235189042,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.615718581611578,
+    "storage_min_mig": 205.43062500000008
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.55966878560534,
+    "mean_lpcd": 170.49558054846588,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.42720555445515,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.74206781119982,
+    "mean_lpcd": 170.5969102502235,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 30.492838411399827,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.49283841139983,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 6,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 161.34269614454757,
+    "mean_lpcd": 196.392850324018,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 43.55514237617505,
+    "storage_min_mig": 205.4306250000002
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.13004191941953,
+    "mean_lpcd": 199.07411892722226,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.80351208052393,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 199.1295930149372,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 44.86082184483927,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.86082184483928,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 6,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 137.75092012780766,
+    "mean_lpcd": 172.80107430727807,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.947468521814447,
+    "storage_min_mig": 205.43062500000005
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.56770326611186,
+    "mean_lpcd": 170.5117802739146,
+    "days_below_30": 0,
+    "days_below_91": 2,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.491812171378776,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.7420678111998,
+    "mean_lpcd": 170.59691025022346,
+    "days_below_30": 0,
+    "days_below_91": 2,
+    "hospital_min_pct": 33.56086672019462,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.56086672019462,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 9,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 148.8535213876555,
+    "mean_lpcd": 183.51798199702364,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.95292362527989,
+    "storage_min_mig": 117.36448242187512
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.11929383142142,
+    "mean_lpcd": 170.40990167332842,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.70384918737273,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 170.51131220192931,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 40.75978737146712,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.75978737146711,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 9,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 124.69306470200996,
+    "mean_lpcd": 159.3575253113781,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 18.02654070847027,
+    "storage_min_mig": 117.36448242187504
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.55966878560534,
+    "mean_lpcd": 141.85027662751233,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.42720555445515,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.74206781119982,
+    "mean_lpcd": 141.97862943721557,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 30.492838411399827,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.49283841139983,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 9,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 147.4917847421382,
+    "mean_lpcd": 181.34032498613095,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 34.97886578688926,
+    "storage_min_mig": 117.36448242187515
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.13004191941953,
+    "mean_lpcd": 170.4260932579547,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.80351208052393,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 170.51131220192931,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 44.86082184483927,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.86082184483928,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 3,
+   "actual": 9,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 123.90000872539825,
+    "mean_lpcd": 157.74854896939104,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 20.371191932528642,
+    "storage_min_mig": 117.36448242187507
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.56770326611186,
+    "mean_lpcd": 141.86375460464706,
+    "days_below_30": 0,
+    "days_below_91": 5,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.491812171378776,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.7420678111998,
+    "mean_lpcd": 141.97862943721557,
+    "days_below_30": 0,
+    "days_below_91": 5,
+    "hospital_min_pct": 33.56086672019462,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.56086672019462,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 7,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 178.15635839773196,
+    "mean_lpcd": 186.1290999225518,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 46.630594650685346,
+    "storage_min_mig": 265.8575757575757
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 186.77864677101613,
+    "mean_lpcd": 186.77864677101613,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.20878120861474,
+    "storage_min_mig": 53.100000000000534
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 186.86461552364807,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 40.75978737146712,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.75978737146711,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 7,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 153.9959017120864,
+    "mean_lpcd": 161.96864323690625,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.70421173387574,
+    "storage_min_mig": 265.8575757575758
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 158.21902172519998,
+    "mean_lpcd": 158.21902172520007,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 56.932137575697126,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.74206781119982,
+    "mean_lpcd": 158.33193275893436,
+    "days_below_30": 0,
+    "days_below_91": 4,
+    "hospital_min_pct": 30.492838411399827,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.49283841139983,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 7,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 176.1049014721496,
+    "mean_lpcd": 183.8899832998728,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 52.695678495359246,
+    "storage_min_mig": 265.85757575757583
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 186.79639364039332,
+    "mean_lpcd": 186.7963936403933,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 73.97800210333916,
+    "storage_min_mig": 53.100000000000534
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 186.8646155236481,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 44.86082184483927,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.86082184483928,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 7,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 152.51312545540966,
+    "mean_lpcd": 160.29820728313285,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 38.08800464099865,
+    "storage_min_mig": 265.85757575757583
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 158.2340549870856,
+    "mean_lpcd": 158.23405498708567,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 62.66630219419399,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.7420678111998,
+    "mean_lpcd": 158.33193275893436,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 33.56086672019462,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.56086672019462,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 10,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 152.95961030572312,
+    "mean_lpcd": 177.7846030980138,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.149772730245076,
+    "storage_min_mig": 142.85710227272736
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.11929383142142,
+    "mean_lpcd": 164.68084088913776,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.70384918737273,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 164.78765603932771,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 40.75978737146712,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.75978737146711,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 10,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 128.79915362007756,
+    "mean_lpcd": 153.62414641236825,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 20.22338981343546,
+    "storage_min_mig": 142.85710227272727
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.55966878560534,
+    "mean_lpcd": 136.12121584332164,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.42720555445515,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.74206781119982,
+    "mean_lpcd": 136.254973274614,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 30.492838411399827,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.49283841139983,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 10,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 151.50122592614625,
+    "mean_lpcd": 175.7418964231102,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 37.46145163005224,
+    "storage_min_mig": 142.8571022727274
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.13004191941953,
+    "mean_lpcd": 164.6964881241012,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.80351208052393,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 164.78765603932771,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 44.86082184483927,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.86082184483928,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 10,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 127.90944990940628,
+    "mean_lpcd": 152.15012040637026,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 22.85377777569164,
+    "storage_min_mig": 142.85710227272742
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.56770326611186,
+    "mean_lpcd": 136.13414947079355,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.491812171378776,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.7420678111998,
+    "mean_lpcd": 136.254973274614,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 33.56086672019462,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.56086672019462,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 13,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 144.601570147129,
+    "mean_lpcd": 170.64827159533104,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.678034926205594,
+    "storage_min_mig": 90.96627752130684
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.11929383142142,
+    "mean_lpcd": 152.78202233735703,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.70384918737273,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 152.9000624708475,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 40.75978737146712,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.75978737146711,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 13,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 120.44111346148345,
+    "mean_lpcd": 146.4878149096855,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.751652009395977,
+    "storage_min_mig": 90.96627752130684
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.55966878560534,
+    "mean_lpcd": 124.22239729154093,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.42720555445515,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.74206781119982,
+    "mean_lpcd": 124.36737970613382,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 30.492838411399827,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.49283841139983,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 13,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 143.33991449375011,
+    "mean_lpcd": 168.77353748093336,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 32.40809000336869,
+    "storage_min_mig": 90.96627752130692
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.13004191941953,
+    "mean_lpcd": 152.79653899994386,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.80351208052393,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 152.9000624708475,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 44.86082184483927,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.86082184483928,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 7,
+   "actual": 13,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 119.74813847701017,
+    "mean_lpcd": 145.1817614641934,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 17.80041614900809,
+    "storage_min_mig": 90.96627752130689
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.56770326611186,
+    "mean_lpcd": 124.23420034663626,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.491812171378776,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.7420678111998,
+    "mean_lpcd": 124.36737970613382,
+    "days_below_30": 0,
+    "days_below_91": 9,
+    "hospital_min_pct": 33.56086672019462,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.56086672019462,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 10,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 167.58198542797086,
+    "mean_lpcd": 173.95435062039633,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.97306938571369,
+    "storage_min_mig": 222.12407407407403
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 164.68084088913773,
+    "mean_lpcd": 164.68084088913773,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 59.25730160224213,
+    "storage_min_mig": 53.10000000000031
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 164.78765603932771,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 40.75978737146712,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.75978737146711,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 10,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 143.4215287423253,
+    "mean_lpcd": 149.7938939347508,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.04668646890408,
+    "storage_min_mig": 222.12407407407412
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 136.12121584332166,
+    "mean_lpcd": 136.12121584332164,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 48.980657969324554,
+    "storage_min_mig": 53.100000000000335
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.74206781119982,
+    "mean_lpcd": 136.254973274614,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 30.492838411399827,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.49283841139983,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 10,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 165.77942452169572,
+    "mean_lpcd": 172.001799134585,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 46.302298040410726,
+    "storage_min_mig": 222.1240740740741
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 164.69648812410117,
+    "mean_lpcd": 164.69648812410114,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 65.22565509649459,
+    "storage_min_mig": 53.10000000000031
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 164.78765603932771,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 44.86082184483927,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.86082184483928,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 10,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 142.18764850495577,
+    "mean_lpcd": 148.4100231178451,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 31.694624186050124,
+    "storage_min_mig": 222.1240740740742
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 136.13414947079352,
+    "mean_lpcd": 136.13414947079352,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 53.913955187349444,
+    "storage_min_mig": 53.100000000000335
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.7420678111998,
+    "mean_lpcd": 136.254973274614,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 33.56086672019462,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.56086672019462,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 13,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 149.98786269377854,
+    "mean_lpcd": 169.4052810076427,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 31.559821511031036,
+    "storage_min_mig": 124.40703125000005
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.11929383142142,
+    "mean_lpcd": 152.78202233735703,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.70384918737273,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 152.9000624708475,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 40.75978737146712,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.75978737146711,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 13,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 125.82740600813297,
+    "mean_lpcd": 145.24482432199719,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 18.633438594221424,
+    "storage_min_mig": 124.4070312500001
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.55966878560534,
+    "mean_lpcd": 124.22239729154096,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.42720555445515,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.74206781119982,
+    "mean_lpcd": 124.36737970613382,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 30.492838411399827,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.49283841139983,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 13,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 148.5994263057387,
+    "mean_lpcd": 167.55980398585905,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 35.66470082945364,
+    "storage_min_mig": 124.40703125000005
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.13004191941953,
+    "mean_lpcd": 152.79653899994383,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.80351208052393,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 152.9000624708475,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 44.86082184483927,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.86082184483928,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 13,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 125.00765028899878,
+    "mean_lpcd": 143.9680279691191,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 21.057026975093045,
+    "storage_min_mig": 124.40703125000013
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.56770326611186,
+    "mean_lpcd": 124.23420034663626,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.491812171378776,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.7420678111998,
+    "mean_lpcd": 124.36737970613382,
+    "days_below_30": 0,
+    "days_below_91": 9,
+    "hospital_min_pct": 33.56086672019462,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.56086672019462,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 16,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 143.34786412333986,
+    "mean_lpcd": 164.85600175587842,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.00727425559967,
+    "storage_min_mig": 83.18265380859381
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.11929383142142,
+    "mean_lpcd": 145.34526074249413,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.70384918737273,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 145.47031649054745,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 40.75978737146712,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.75978737146711,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 16,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 119.18740743769433,
+    "mean_lpcd": 140.69554507023287,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.080891338790055,
+    "storage_min_mig": 83.18265380859381
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.55966878560534,
+    "mean_lpcd": 116.78563569667806,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.42720555445515,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.74206781119982,
+    "mean_lpcd": 116.93763372583368,
+    "days_below_30": 0,
+    "days_below_91": 13,
+    "hospital_min_pct": 30.492838411399827,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 30.49283841139983,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 16,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 142.1157177788907,
+    "mean_lpcd": 163.11760413253464,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 31.650085759366153,
+    "storage_min_mig": 83.18265380859384
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 113.13004191941953,
+    "mean_lpcd": 145.35907079734557,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.80351208052393,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 113.27475057591356,
+    "mean_lpcd": 145.47031649054742,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 44.86082184483927,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 44.86082184483928,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.7,
+   "announced": 10,
+   "actual": 16,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 118.52394176215076,
+    "mean_lpcd": 139.5258281157947,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 17.042411905005558,
+    "storage_min_mig": 83.18265380859384
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 84.56770326611186,
+    "mean_lpcd": 116.79673214403792,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.491812171378776,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 84.7420678111998,
+    "mean_lpcd": 116.93763372583368,
+    "days_below_30": 0,
+    "days_below_91": 12,
+    "hospital_min_pct": 33.56086672019462,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.56086672019462,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 3,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 189.86275858347318,
+    "mean_lpcd": 189.8627585834732,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 52.89377971159553,
+    "storage_min_mig": 414.18
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 242.58007416410558,
+    "mean_lpcd": 242.58007416410558,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 87.28787477538813,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 172.02400499920952,
+    "mean_lpcd": 242.61340154836094,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 61.89960102235632,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.89960102235633,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 3,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 165.70230189782762,
+    "mean_lpcd": 165.70230189782762,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 39.96739679478591,
+    "storage_min_mig": 414.18000000000006
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 214.02044911828952,
+    "mean_lpcd": 214.02044911828952,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 77.01123114247052,
+    "storage_min_mig": 53.10000000000025
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 86.42595670506834,
+    "mean_lpcd": 214.0807187836472,
+    "days_below_30": 0,
+    "days_below_91": 1,
+    "hospital_min_pct": 31.098754142154483,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 31.098754142154483,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 3,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 187.53576036433333,
+    "mean_lpcd": 187.53576036433333,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 59.77349486890208,
+    "storage_min_mig": 414.18000000000006
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 242.60312303486316,
+    "mean_lpcd": 242.60312303486316,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 96.07944776867892,
+    "storage_min_mig": 53.10000000000025
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 222.8349643590334,
+    "mean_lpcd": 242.6134015483609,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 88.25055527456043,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 88.25055527456043,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 3,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 163.94398434759336,
+    "mean_lpcd": 163.94398434759336,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 45.165821014541464,
+    "storage_min_mig": 414.18
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 214.04078438155548,
+    "mean_lpcd": 214.04078438155548,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 84.76774785953376,
+    "storage_min_mig": 53.10000000000025
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 137.23691606489223,
+    "mean_lpcd": 214.08071878364717,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 54.3506899006265,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 54.3506899006265,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 6,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 127.160031364343,
+    "mean_lpcd": 163.0550708593523,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 19.346422866958903,
+    "storage_min_mig": 205.43062500000002
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.70825063838454,
+    "mean_lpcd": 156.6441624012451,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.443033392490115,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 156.7585591093373,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 25.513368165767197,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.513368165767197,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 6,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 102.99957467869744,
+    "mean_lpcd": 138.89461417370674,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 6.420039950149285,
+    "storage_min_mig": 205.43062500000002
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.148625592568486,
+    "mean_lpcd": 128.084537355429,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.166389759572537,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.37103390559991,
+    "mean_lpcd": 128.22587634462357,
+    "days_below_30": 0,
+    "days_below_91": 4,
+    "hospital_min_pct": 15.246419205699913,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.246419205699915,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 6,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 126.30890875968875,
+    "mean_lpcd": 161.35906293915917,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 21.862746702449552,
+    "storage_min_mig": 205.43062500000008
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.71496901925764,
+    "mean_lpcd": 156.6590460270604,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.005637715443374,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 156.75855910933728,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 28.080388484741967,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.080388484741963,
+    "storage_min_mig": 53.10000000000001
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 6,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 102.71713274294882,
+    "mean_lpcd": 137.76728692241923,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 7.25507284808894,
+    "storage_min_mig": 205.43062499999996
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.152630365949975,
+    "mean_lpcd": 128.09670737375276,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.693937806298212,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.3710339055999,
+    "mean_lpcd": 128.22587634462354,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 16.78043336009731,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.78043336009731,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 9,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 112.97524320947183,
+    "mean_lpcd": 147.63970381884,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.7572449938176,
+    "storage_min_mig": 117.36448242187504
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.70825063838454,
+    "mean_lpcd": 127.99885848029155,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.443033392490115,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 128.1402782963294,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 25.513368165767197,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.513368165767197,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 9,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 86.8737523282101,
+    "mean_lpcd": 123.26357666701486,
+    "days_below_30": 0,
+    "days_below_91": 1,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 117.36448242187502
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.148625592568486,
+    "mean_lpcd": 99.43923343447551,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.166389759572537,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.37103390559991,
+    "mean_lpcd": 99.60759553161569,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 15.246419205699913,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.246419205699915,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 9,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 112.45799735727938,
+    "mean_lpcd": 146.30653760127217,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 13.28647011316375,
+    "storage_min_mig": 117.36448242187507
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.71496901925764,
+    "mean_lpcd": 128.0110203577928,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.005637715443374,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 128.1402782963294,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 28.080388484741967,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.080388484741963,
+    "storage_min_mig": 53.10000000000001
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 3,
+   "actual": 9,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 86.8737523282101,
+    "mean_lpcd": 122.49337613871785,
+    "days_below_30": 0,
+    "days_below_91": 1,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 117.36448242187502
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.152630365949975,
+    "mean_lpcd": 99.44868170448515,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.693937806298212,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.3710339055999,
+    "mean_lpcd": 99.60759553161567,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 16.78043336009731,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.78043336009731,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 7,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 142.27808021954831,
+    "mean_lpcd": 150.25082174436815,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 27.434916019223078,
+    "storage_min_mig": 265.8575757575758
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 144.36760357797922,
+    "mean_lpcd": 144.36760357797928,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 51.94796541373209,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 144.4935816180482,
+    "days_below_30": 0,
+    "days_below_91": 4,
+    "hospital_min_pct": 25.513368165767197,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.513368165767197,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 7,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 118.11762353390277,
+    "mean_lpcd": 126.09036505872264,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 14.508533102413455,
+    "storage_min_mig": 265.8575757575758
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 115.80797853216315,
+    "mean_lpcd": 115.80797853216322,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 41.67132178081451,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.37103390559991,
+    "mean_lpcd": 115.96089885333447,
+    "days_below_30": 0,
+    "days_below_91": 5,
+    "hospital_min_pct": 15.246419205699913,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.246419205699915,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 7,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 141.0711140872908,
+    "mean_lpcd": 148.85619591501398,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 31.003282821633753,
+    "storage_min_mig": 265.85757575757583
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 144.3813207402314,
+    "mean_lpcd": 144.38132074023147,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 57.18012773825858,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 144.49358161804818,
+    "days_below_30": 0,
+    "days_below_91": 4,
+    "hospital_min_pct": 28.080388484741967,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.080388484741963,
+    "storage_min_mig": 53.10000000000001
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 7,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 117.47933807055087,
+    "mean_lpcd": 125.26441989827406,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.39560896727316,
+    "storage_min_mig": 265.85757575757583
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 115.81898208692367,
+    "mean_lpcd": 115.8189820869238,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 45.86842782911341,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.3710339055999,
+    "mean_lpcd": 115.96089885333446,
+    "days_below_30": 0,
+    "days_below_91": 4,
+    "hospital_min_pct": 16.78043336009731,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.78043336009731,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 10,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 117.08133212753945,
+    "mean_lpcd": 141.90632491983013,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 13.954094098782793,
+    "storage_min_mig": 142.8571022727273
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.70825063838454,
+    "mean_lpcd": 122.26979769610084,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.443033392490115,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 122.41662213372781,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 25.513368165767197,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.513368165767197,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 10,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 92.92087544189391,
+    "mean_lpcd": 117.7458682341846,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 1.0277111819731752,
+    "storage_min_mig": 142.85710227272727
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.148625592568486,
+    "mean_lpcd": 93.71017265028479,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.166389759572537,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.37103390559991,
+    "mean_lpcd": 93.8839393690141,
+    "days_below_30": 0,
+    "days_below_91": 8,
+    "hospital_min_pct": 15.246419205699913,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.246419205699915,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 10,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 116.46743854128741,
+    "mean_lpcd": 140.70810903825142,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.769055956326742,
+    "storage_min_mig": 142.85710227272736
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.71496901925764,
+    "mean_lpcd": 122.28141522393935,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.005637715443374,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 122.41662213372781,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 28.080388484741967,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.080388484741963,
+    "storage_min_mig": 53.10000000000001
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 10,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 92.87566252454747,
+    "mean_lpcd": 117.1163330215115,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 1.1613821019661459,
+    "storage_min_mig": 142.85710227272733
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.152630365949975,
+    "mean_lpcd": 93.71907657063166,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.693937806298212,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.3710339055999,
+    "mean_lpcd": 93.88393936901409,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 16.78043336009731,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.78043336009731,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 13,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 108.72329196894535,
+    "mean_lpcd": 134.76999341714742,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 9.482356294743305,
+    "storage_min_mig": 90.96627752130686
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.70825063838454,
+    "mean_lpcd": 110.37097914432015,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.443033392490115,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 110.5290285652476,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 25.513368165767197,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.513368165767197,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 13,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 78.84496974102468,
+    "mean_lpcd": 109.75307083269279,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 90.96627752130682
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.148625592568486,
+    "mean_lpcd": 81.81135409850411,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.166389759572537,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.37103390559991,
+    "mean_lpcd": 81.9963458005339,
+    "days_below_30": 0,
+    "days_below_91": 11,
+    "hospital_min_pct": 15.246419205699913,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.246419205699915,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 13,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 108.30612710889129,
+    "mean_lpcd": 133.73975009607452,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.715694329643195,
+    "storage_min_mig": 90.96627752130689
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.71496901925764,
+    "mean_lpcd": 110.38146609978206,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.005637715443374,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 110.5290285652476,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 28.080388484741967,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.080388484741963,
+    "storage_min_mig": 53.10000000000001
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 7,
+   "actual": 13,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 78.84496974102468,
+    "mean_lpcd": 109.26881297679039,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 90.96627752130685
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.152630365949975,
+    "mean_lpcd": 81.81912744647435,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.693937806298212,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.3710339055999,
+    "mean_lpcd": 81.9963458005339,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 16.78043336009731,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.78043336009731,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 10,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 131.7037072497872,
+    "mean_lpcd": 138.07607244221268,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 21.77739075425141,
+    "storage_min_mig": 222.12407407407412
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 122.26979769610087,
+    "mean_lpcd": 122.26979769610087,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 43.99648580735953,
+    "storage_min_mig": 53.100000000000136
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 122.41662213372781,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 25.513368165767197,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.513368165767197,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 10,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 107.54325056414166,
+    "mean_lpcd": 113.91561575656712,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 8.851007837441797,
+    "storage_min_mig": 222.12407407407403
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 93.71017265028446,
+    "mean_lpcd": 93.71017265028478,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.719842174441816,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.37103390559991,
+    "mean_lpcd": 93.8839393690141,
+    "days_below_30": 0,
+    "days_below_91": 8,
+    "hospital_min_pct": 15.246419205699913,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.246419205699915,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 10,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 130.7456371368369,
+    "mean_lpcd": 136.9680117497262,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 24.609902366685237,
+    "storage_min_mig": 222.12407407407403
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 122.2814152239393,
+    "mean_lpcd": 122.2814152239393,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 48.42778073141403,
+    "storage_min_mig": 53.100000000000364
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 122.41662213372781,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 28.080388484741967,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.080388484741963,
+    "storage_min_mig": 53.10000000000001
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 10,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 107.15386112009698,
+    "mean_lpcd": 113.37623573298625,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.00222851232464,
+    "storage_min_mig": 222.124074074074
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 93.71907657063164,
+    "mean_lpcd": 93.71907657063164,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 37.116080822268884,
+    "storage_min_mig": 53.10000000000008
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.3710339055999,
+    "mean_lpcd": 93.88393936901409,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 16.78043336009731,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.78043336009731,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 13,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 114.10958451559489,
+    "mean_lpcd": 133.52700282945904,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 12.364142879568758,
+    "storage_min_mig": 124.4070312500001
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.70825063838454,
+    "mean_lpcd": 110.37097914432017,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.443033392490115,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 110.5290285652476,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 25.513368165767197,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.513368165767197,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 13,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 89.01568181218937,
+    "mean_lpcd": 109.29474260398582,
+    "days_below_30": 0,
+    "days_below_91": 1,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 124.40703125
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.148625592568486,
+    "mean_lpcd": 81.8113540985041,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.166389759572537,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.37103390559991,
+    "mean_lpcd": 81.9963458005339,
+    "days_below_30": 0,
+    "days_below_91": 11,
+    "hospital_min_pct": 15.246419205699913,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.246419205699915,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 13,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 113.56563892087989,
+    "mean_lpcd": 132.52601660100024,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 13.972305155728144,
+    "storage_min_mig": 124.40703124999999
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.71496901925764,
+    "mean_lpcd": 110.38146609978202,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.005637715443374,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 110.5290285652476,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 28.080388484741967,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.080388484741963,
+    "storage_min_mig": 53.10000000000001
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 13,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 89.01568181218937,
+    "mean_lpcd": 108.86053434641794,
+    "days_below_30": 0,
+    "days_below_91": 1,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 124.40703125
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.152630365949975,
+    "mean_lpcd": 81.81912744647434,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.693937806298212,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.3710339055999,
+    "mean_lpcd": 81.9963458005339,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 16.78043336009731,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.78043336009731,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 16,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 107.46958594515623,
+    "mean_lpcd": 128.97772357769477,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 8.811595624137384,
+    "storage_min_mig": 83.18265380859378
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.70825063838454,
+    "mean_lpcd": 102.93421754945726,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.443033392490115,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 103.09928258494753,
+    "days_below_30": 0,
+    "days_below_91": 13,
+    "hospital_min_pct": 25.513368165767197,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 25.513368165767197,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 16,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 76.47764882790874,
+    "mean_lpcd": 103.7769108140937,
+    "days_below_30": 0,
+    "days_below_91": 4,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 83.18265380859376
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.148625592568486,
+    "mean_lpcd": 74.37459250364117,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.166389759572537,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.37103390559991,
+    "mean_lpcd": 74.56659982023378,
+    "days_below_30": 0,
+    "days_below_91": 14,
+    "hospital_min_pct": 15.246419205699913,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 15.246419205699915,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 16,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 107.08193039403186,
+    "mean_lpcd": 128.08381674767583,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 9.957690085640655,
+    "storage_min_mig": 83.18265380859376
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 70.71496901925764,
+    "mean_lpcd": 102.94399789718369,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.005637715443374,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 70.90371667031364,
+    "mean_lpcd": 103.0992825849475,
+    "days_below_30": 0,
+    "days_below_91": 13,
+    "hospital_min_pct": 28.080388484741967,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.080388484741963,
+    "storage_min_mig": 53.10000000000001
+   }
+  },
+  {
+   "loss": 0.85,
+   "announced": 10,
+   "actual": 16,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 76.47764882790874,
+    "mean_lpcd": 103.42411660481977,
+    "days_below_30": 0,
+    "days_below_91": 4,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 83.18265380859376
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 42.152630365949975,
+    "mean_lpcd": 74.38165924387602,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.693937806298212,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 42.3710339055999,
+    "mean_lpcd": 74.56659982023378,
+    "days_below_30": 0,
+    "days_below_91": 13,
+    "hospital_min_pct": 16.78043336009731,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.78043336009731,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 3,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 153.9844804052895,
+    "mean_lpcd": 153.98448040528953,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 33.69810108013324,
+    "storage_min_mig": 414.17999999999995
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 200.16903097106874,
+    "mean_lpcd": 200.16903097106874,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 72.0270589805055,
+    "storage_min_mig": 53.100000000000136
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 44.91090328240978,
+    "mean_lpcd": 200.24236764276102,
+    "days_below_30": 0,
+    "days_below_91": 1,
+    "hospital_min_pct": 16.160343405256565,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 16.16034340525656,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 3,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 129.82402371964398,
+    "mean_lpcd": 129.82402371964398,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 20.771718163323627,
+    "storage_min_mig": 414.18000000000006
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 171.60940592525267,
+    "mean_lpcd": 171.60940592525267,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 61.75041534758794,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 1.2164214282128854e-14,
+    "mean_lpcd": 171.70968487804728,
+    "days_below_30": 1,
+    "days_below_91": 1,
+    "hospital_min_pct": 4.377063601197313e-15,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 4.377063601197313e-15,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 3,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 152.50197297947452,
+    "mean_lpcd": 152.50197297947452,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 38.08109919517658,
+    "storage_min_mig": 414.17999999999995
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 200.18805013470126,
+    "mean_lpcd": 200.18805013470126,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 79.28157340359837,
+    "storage_min_mig": 53.10000000000025
+   },
+   "no_plan": {
+    "dry_day": null,
+    "min_lpcd": 95.72186264223369,
+    "mean_lpcd": 200.242367642761,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 37.90925519426852,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 37.90925519426852,
+    "storage_min_mig": 53.10000000000002
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 3,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 128.91019696273457,
+    "mean_lpcd": 128.91019696273457,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 23.47342534081598,
+    "storage_min_mig": 414.18000000000006
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 171.6257114813936,
+    "mean_lpcd": 171.6257114813936,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 67.96987349445322,
+    "storage_min_mig": 53.10000000000002
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 10.12381434809248,
+    "mean_lpcd": 171.70968487804726,
+    "days_below_30": 1,
+    "days_below_91": 1,
+    "hospital_min_pct": 4.009389820334563,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 4.009389820334563,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 6,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 91.28175318615934,
+    "mean_lpcd": 127.17679268116865,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.15074423549661484,
+    "storage_min_mig": 205.43062499999996
+   },
+   "equal_cut": {
+    "dry_day": 4,
+    "min_lpcd": 28.29720744534769,
+    "mean_lpcd": 114.23311920820822,
+    "days_below_30": 3,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.182217597607506,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.53268276471374,
+    "mean_lpcd": 114.38752520373738,
+    "days_below_30": 3,
+    "days_below_91": 4,
+    "hospital_min_pct": 10.266948960067282,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.266948960067282,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 6,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 45.91083786805139,
+    "mean_lpcd": 96.44706488822924,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 205.43062500000008
+   },
+   "equal_cut": {
+    "dry_day": 4,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 85.80470296262634,
+    "days_below_30": 3,
+    "days_below_91": 3,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 85.85484243902364,
+    "days_below_30": 4,
+    "days_below_91": 4,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 6,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 91.27512137482994,
+    "mean_lpcd": 126.32527555430038,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.17035102872404792,
+    "storage_min_mig": 205.43062500000002
+   },
+   "equal_cut": {
+    "dry_day": 4,
+    "min_lpcd": 28.299896119095752,
+    "mean_lpcd": 114.24397312689852,
+    "days_below_30": 3,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.207763350362814,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.532682764713737,
+    "mean_lpcd": 114.38752520373737,
+    "days_below_30": 3,
+    "days_below_91": 3,
+    "hospital_min_pct": 11.299955124644653,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.29995512464465,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 6,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 45.91083786805139,
+    "mean_lpcd": 95.99015150977452,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 205.43062500000008
+   },
+   "equal_cut": {
+    "dry_day": 4,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 85.8128557406968,
+    "days_below_30": 3,
+    "days_below_91": 3,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 85.85484243902363,
+    "days_below_30": 4,
+    "days_below_91": 4,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 9,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 64.74747762817663,
+    "mean_lpcd": 108.7800430858828,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 117.36448242187504
+   },
+   "equal_cut": {
+    "dry_day": 4,
+    "min_lpcd": 28.29720744534769,
+    "mean_lpcd": 85.58781528725471,
+    "days_below_30": 6,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.182217597607506,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.53268276471374,
+    "mean_lpcd": 85.76924439072951,
+    "days_below_30": 6,
+    "days_below_91": 7,
+    "hospital_min_pct": 10.266948960067282,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.266948960067282,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 9,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": 8,
+    "min_lpcd": 19.12629267965404,
+    "mean_lpcd": 73.0864962410823,
+    "days_below_30": 2,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 117.36448242187504
+   },
+   "equal_cut": {
+    "dry_day": 4,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 57.20313530841756,
+    "days_below_30": 6,
+    "days_below_91": 6,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 57.236561626015764,
+    "days_below_30": 7,
+    "days_below_91": 7,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 9,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 64.74747762817663,
+    "mean_lpcd": 108.21236500130394,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 117.36448242187504
+   },
+   "equal_cut": {
+    "dry_day": 4,
+    "min_lpcd": 28.299896119095752,
+    "mean_lpcd": 85.59594745763094,
+    "days_below_30": 6,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.207763350362814,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.532682764713737,
+    "mean_lpcd": 85.7692443907295,
+    "days_below_30": 6,
+    "days_below_91": 6,
+    "hospital_min_pct": 11.299955124644653,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.29995512464465,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 3,
+   "actual": 9,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": 8,
+    "min_lpcd": 19.12629267965404,
+    "mean_lpcd": 72.78188732211248,
+    "days_below_30": 2,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 117.36448242187504
+   },
+   "equal_cut": {
+    "dry_day": 4,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 57.208570493797865,
+    "days_below_30": 6,
+    "days_below_91": 6,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 57.23656162601575,
+    "days_below_30": 7,
+    "days_below_91": 7,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 7,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 106.39980204136465,
+    "mean_lpcd": 114.3725435661845,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 8.239237387760786,
+    "storage_min_mig": 265.85757575757566
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 101.95656038494242,
+    "mean_lpcd": 101.95656038494243,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 36.68714961884951,
+    "storage_min_mig": 53.100000000000136
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.53268276471374,
+    "mean_lpcd": 102.1225477124483,
+    "days_below_30": 4,
+    "days_below_91": 5,
+    "hospital_min_pct": 10.266948960067282,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.266948960067282,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 7,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 74.45762040026628,
+    "mean_lpcd": 87.9952494553535,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 265.85757575757583
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 73.39693533912624,
+    "mean_lpcd": 73.39693533912634,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 26.410505985931877,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 73.58986494773455,
+    "days_below_30": 5,
+    "days_below_91": 5,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 7,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 106.037326702432,
+    "mean_lpcd": 113.82240853015514,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 9.31088714790826,
+    "storage_min_mig": 265.85757575757566
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 101.96624784006956,
+    "mean_lpcd": 101.96624784006954,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 40.382253373178045,
+    "storage_min_mig": 53.100000000000136
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.532682764713737,
+    "mean_lpcd": 102.12254771244828,
+    "days_below_30": 4,
+    "days_below_91": 4,
+    "hospital_min_pct": 11.299955124644653,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.29995512464465,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 7,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 74.45762040026628,
+    "mean_lpcd": 87.95505185387317,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 265.85757575757583
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 73.4039091867619,
+    "mean_lpcd": 73.4039091867619,
+    "days_below_30": 0,
+    "days_below_91": 7,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 29.070553464032898,
+    "storage_min_mig": 53.100000000000136
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 73.58986494773454,
+    "days_below_30": 5,
+    "days_below_91": 5,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 10,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 72.50083446176403,
+    "mean_lpcd": 104.71565901780329,
+    "days_below_30": 0,
+    "days_below_91": 2,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 142.85710227272727
+   },
+   "equal_cut": {
+    "dry_day": 8,
+    "min_lpcd": 28.29720744534769,
+    "mean_lpcd": 79.858754503064,
+    "days_below_30": 3,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.182217597607506,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.53268276471374,
+    "mean_lpcd": 80.04558822812793,
+    "days_below_30": 7,
+    "days_below_91": 8,
+    "hospital_min_pct": 10.266948960067282,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.266948960067282,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 10,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": 10,
+    "min_lpcd": 26.879649513241446,
+    "mean_lpcd": 72.69377344548104,
+    "days_below_30": 1,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 142.85710227272733
+   },
+   "equal_cut": {
+    "dry_day": 8,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 51.37785473738845,
+    "days_below_30": 3,
+    "days_below_91": 10,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 51.512905463414185,
+    "days_below_30": 8,
+    "days_below_91": 8,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 10,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 72.50083446176403,
+    "mean_lpcd": 104.32715740568139,
+    "days_below_30": 0,
+    "days_below_91": 2,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 142.85710227272727
+   },
+   "equal_cut": {
+    "dry_day": 8,
+    "min_lpcd": 28.299896119095752,
+    "mean_lpcd": 79.86634232377742,
+    "days_below_30": 3,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.207763350362814,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.532682764713737,
+    "mean_lpcd": 80.04558822812791,
+    "days_below_30": 7,
+    "days_below_91": 7,
+    "hospital_min_pct": 11.299955124644653,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.29995512464465,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 10,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": 10,
+    "min_lpcd": 26.879649513241446,
+    "mean_lpcd": 72.66563512444479,
+    "days_below_30": 1,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 142.85710227272733
+   },
+   "equal_cut": {
+    "dry_day": 8,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 51.382736430733324,
+    "days_below_30": 3,
+    "days_below_91": 10,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 51.51290546341418,
+    "days_below_30": 8,
+    "days_below_91": 8,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 13,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 56.71869504099119,
+    "mean_lpcd": 94.62376958162251,
+    "days_below_30": 0,
+    "days_below_91": 5,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 90.96627752130684
+   },
+   "equal_cut": {
+    "dry_day": 8,
+    "min_lpcd": 28.29720744534769,
+    "mean_lpcd": 67.95993595128331,
+    "days_below_30": 6,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.182217597607506,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.53268276471374,
+    "mean_lpcd": 68.15799465964773,
+    "days_below_30": 10,
+    "days_below_91": 11,
+    "hospital_min_pct": 10.266948960067282,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.266948960067282,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 13,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": 10,
+    "min_lpcd": 11.09751009246858,
+    "mean_lpcd": 59.463584153254025,
+    "days_below_30": 4,
+    "days_below_91": 9,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 90.96627752130684
+   },
+   "equal_cut": {
+    "dry_day": 8,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 39.52142672106804,
+    "days_below_30": 6,
+    "days_below_91": 13,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 39.62531189493399,
+    "days_below_30": 11,
+    "days_below_91": 11,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 13,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 56.71869504099119,
+    "mean_lpcd": 94.32492218768259,
+    "days_below_30": 0,
+    "days_below_91": 5,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 90.96627752130684
+   },
+   "equal_cut": {
+    "dry_day": 8,
+    "min_lpcd": 28.299896119095752,
+    "mean_lpcd": 67.9663931996201,
+    "days_below_30": 6,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.207763350362814,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.532682764713737,
+    "mean_lpcd": 68.15799465964773,
+    "days_below_30": 10,
+    "days_below_91": 10,
+    "hospital_min_pct": 11.299955124644653,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.29995512464465,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 7,
+   "actual": 13,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": 10,
+    "min_lpcd": 11.09751009246858,
+    "mean_lpcd": 59.44193929091845,
+    "days_below_30": 4,
+    "days_below_91": 9,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 90.96627752130684
+   },
+   "equal_cut": {
+    "dry_day": 8,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 39.525181869794864,
+    "days_below_30": 6,
+    "days_below_91": 13,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 39.62531189493398,
+    "days_below_30": 11,
+    "days_below_91": 11,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 10,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 95.82542907160357,
+    "mean_lpcd": 102.19779426402904,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 2.5817121227891304,
+    "storage_min_mig": 222.12407407407403
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 79.858754503064,
+    "mean_lpcd": 79.858754503064,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 28.735670012476913,
+    "storage_min_mig": 53.10000000000019
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.53268276471374,
+    "mean_lpcd": 80.04558822812793,
+    "days_below_30": 7,
+    "days_below_91": 8,
+    "hospital_min_pct": 10.266948960067282,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.266948960067282,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 10,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 54.49047196243289,
+    "mean_lpcd": 66.52314397628159,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 222.1240740740742
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 51.29912945724795,
+    "mean_lpcd": 51.29912945724796,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 18.459026379559322,
+    "storage_min_mig": 53.100000000000236
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 51.512905463414185,
+    "days_below_30": 8,
+    "days_below_91": 8,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 10,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 95.71184975197812,
+    "mean_lpcd": 101.93422436486738,
+    "days_below_30": 0,
+    "days_below_91": 0,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 2.9175066929597455,
+    "storage_min_mig": 222.12407407407403
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 79.8663423237774,
+    "mean_lpcd": 79.8663423237774,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 31.62990636633348,
+    "storage_min_mig": 53.10000000000019
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.532682764713737,
+    "mean_lpcd": 80.04558822812791,
+    "days_below_30": 7,
+    "days_below_91": 7,
+    "hospital_min_pct": 11.299955124644653,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.29995512464465,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 10,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 54.49047196243289,
+    "mean_lpcd": 66.52314397628159,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 222.1240740740742
+   },
+   "equal_cut": {
+    "dry_day": null,
+    "min_lpcd": 51.304003670469754,
+    "mean_lpcd": 51.304003670469754,
+    "days_below_30": 0,
+    "days_below_91": 10,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 20.318206457188325,
+    "storage_min_mig": 53.100000000000165
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 51.51290546341418,
+    "days_below_30": 8,
+    "days_below_91": 8,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 13,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 66.88940711215591,
+    "mean_lpcd": 95.90332957130978,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 124.40703125
+   },
+   "equal_cut": {
+    "dry_day": 11,
+    "min_lpcd": 28.29720744534769,
+    "mean_lpcd": 67.95993595128333,
+    "days_below_30": 3,
+    "days_below_91": 13,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.182217597607506,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.53268276471374,
+    "mean_lpcd": 68.15799465964773,
+    "days_below_30": 10,
+    "days_below_91": 11,
+    "hospital_min_pct": 10.266948960067282,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.266948960067282,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 13,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": 12,
+    "min_lpcd": 21.268222163633325,
+    "mean_lpcd": 57.93332513107577,
+    "days_below_30": 2,
+    "days_below_91": 13,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 124.40703125000006
+   },
+   "equal_cut": {
+    "dry_day": 11,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 39.46086881326766,
+    "days_below_30": 3,
+    "days_below_91": 13,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 39.62531189493399,
+    "days_below_30": 11,
+    "days_below_91": 11,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 13,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 66.88940711215591,
+    "mean_lpcd": 95.70058349503158,
+    "days_below_30": 0,
+    "days_below_91": 3,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 124.40703125
+   },
+   "equal_cut": {
+    "dry_day": 11,
+    "min_lpcd": 28.299896119095752,
+    "mean_lpcd": 67.9663931996201,
+    "days_below_30": 3,
+    "days_below_91": 13,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.207763350362814,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.532682764713737,
+    "mean_lpcd": 68.15799465964773,
+    "days_below_30": 10,
+    "days_below_91": 10,
+    "hospital_min_pct": 11.299955124644653,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.29995512464465,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 13,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": 12,
+    "min_lpcd": 21.268222163633325,
+    "mean_lpcd": 57.93332513107577,
+    "days_below_30": 2,
+    "days_below_91": 13,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 124.40703125000006
+   },
+   "equal_cut": {
+    "dry_day": 11,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 39.46461820805366,
+    "days_below_30": 3,
+    "days_below_91": 13,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 39.62531189493398,
+    "days_below_30": 11,
+    "days_below_91": 11,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 16,
+   "season": "summer",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 54.35137412787526,
+    "mean_lpcd": 88.74771121878814,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 83.18265380859378
+   },
+   "equal_cut": {
+    "dry_day": 11,
+    "min_lpcd": 28.29720744534769,
+    "mean_lpcd": 60.5231743564204,
+    "days_below_30": 6,
+    "days_below_91": 16,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.182217597607506,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.53268276471374,
+    "mean_lpcd": 60.72824867934761,
+    "days_below_30": 13,
+    "days_below_91": 14,
+    "hospital_min_pct": 10.266948960067282,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 10.266948960067282,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 16,
+   "season": "summer",
+   "reserve": false,
+   "arif": {
+    "dry_day": 12,
+    "min_lpcd": 8.730189179352655,
+    "mean_lpcd": 49.34311043325001,
+    "days_below_30": 5,
+    "days_below_91": 16,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 83.18265380859377
+   },
+   "equal_cut": {
+    "dry_day": 11,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 32.06195591077997,
+    "days_below_30": 6,
+    "days_below_91": 16,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 32.19556591463387,
+    "days_below_30": 14,
+    "days_below_91": 14,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 16,
+   "season": "average",
+   "reserve": true,
+   "arif": {
+    "dry_day": null,
+    "min_lpcd": 54.35137412787526,
+    "mean_lpcd": 88.5829800318121,
+    "days_below_30": 0,
+    "days_below_91": 6,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 83.18265380859378
+   },
+   "equal_cut": {
+    "dry_day": 11,
+    "min_lpcd": 28.299896119095752,
+    "mean_lpcd": 60.52892499702179,
+    "days_below_30": 6,
+    "days_below_91": 16,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.207763350362814,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 4,
+    "min_lpcd": 28.532682764713737,
+    "mean_lpcd": 60.7282486793476,
+    "days_below_30": 13,
+    "days_below_91": 13,
+    "hospital_min_pct": 11.299955124644653,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 11.29995512464465,
+    "storage_min_mig": 53.1
+   }
+  },
+  {
+   "loss": 1.0,
+   "announced": 10,
+   "actual": 16,
+   "season": "average",
+   "reserve": false,
+   "arif": {
+    "dry_day": 12,
+    "min_lpcd": 8.730189179352655,
+    "mean_lpcd": 49.34311043325001,
+    "days_below_30": 5,
+    "days_below_91": 16,
+    "hospital_min_pct": 100.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 83.18265380859377
+   },
+   "equal_cut": {
+    "dry_day": 11,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 32.065002294043595,
+    "days_below_30": 6,
+    "days_below_91": 16,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   },
+   "no_plan": {
+    "dry_day": 3,
+    "min_lpcd": 0.0,
+    "mean_lpcd": 32.19556591463386,
+    "days_below_30": 14,
+    "days_below_91": 14,
+    "hospital_min_pct": 0.0,
+    "needs_min_pct": 100.0,
+    "business_min_pct": 0.0,
+    "storage_min_mig": 53.1
+   }
+  }
+ ],
+ "grid": "loss {50,70,85,100}% x announced {3,7,10} days x overrun {0,+3,+6} days x {summer peak, average} x reserve {yes,no}"
+}

@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/* Arif palette, shared with the landing page: lapis night, dune sand, falaj turquoise, sun gold, mud brick.
+   Tailwind's slate/teal/amber scales are remapped so every portal screen picks it up. */
+@theme {
+  --font-sans: 'Manrope', system-ui, sans-serif;
+  --color-slate-50: #faf5e9;
+  --color-slate-100: #f4ecda;
+  --color-slate-200: #e9dfc8;
+  --color-slate-300: #d9ceb6;
+  --color-slate-400: #b9ae95;
+  --color-slate-500: #8f87a6;
+  --color-slate-600: #4f5694;
+  --color-slate-700: #363d78;
+  --color-slate-800: #252c62;
+  --color-slate-900: #161d4a;
+  --color-slate-950: #0d1233;
+  --color-teal-200: #a8ece6;
+  --color-teal-300: #6fded5;
+  --color-teal-400: #3cc8bd;
+  --color-teal-500: #3cc8bd;
+  --color-teal-900: #0f4a52;
+  --color-teal-950: #0b3340;
+  --color-amber-200: #f6d9a6;
+  --color-amber-300: #e9b25a;
+  --color-amber-400: #e9a23b;
+  --color-amber-500: #e9a23b;
+  --color-sky-300: #e9dfc8;
+  --color-red-200: #f6c9b8;
+  --color-red-300: #f0a08a;
+  --color-red-400: #e07a5f;
+  --color-red-900: #6b2f24;
+  --color-red-950: #3a1d1a;
+  --color-emerald-300: #8fe3c3;
+  --color-emerald-500: #3cc8a0;
+  --color-sky-500: #ead7ae;
+}
+
+:root {
+  min-height: 100%;
+  font-family: 'Manrope', system-ui, sans-serif;
+  color-scheme: dark;
+  background: #0d1233;
+  color: #f4ecda;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1100px 520px at 75% -10%, rgba(60, 200, 189, 0.10), transparent 60%),
+    radial-gradient(900px 400px at 0% 100%, rgba(233, 162, 59, 0.08), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='none' stroke='%23ead7ae' stroke-opacity='0.045' stroke-width='1.2'%3E%3Crect x='18' y='18' width='28' height='28'/%3E%3Crect x='18' y='18' width='28' height='28' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='5'/%3E%3Cpath d='M0 32H12M52 32H64M32 0V12M32 52V64'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(180deg, #0d1233 0%, #141b45 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+html { background: #141b45; }
+
+.kufi, h1, h2 { font-family: 'Reem Kufi', 'Manrope', sans-serif; }
+
+@layer components {
+  .panel { @apply rounded-2xl border border-slate-800 bg-slate-900/70 p-4 backdrop-blur-sm; }
+  .panel-title { @apply text-lg text-slate-100 mb-3 font-medium; font-family: 'Reem Kufi', 'Manrope', sans-serif; }
+  .lbl { @apply block text-xs text-slate-400 mb-1; }
+  .inp { @apply w-full rounded-lg bg-slate-950 border border-slate-700 px-2 py-1.5 text-sm text-slate-100; }
+  .btn-primary { @apply rounded-xl bg-teal-400 hover:bg-teal-300 text-[#062523] font-bold px-3 py-2 disabled:opacity-50 cursor-pointer; }
+  .btn-ghost { @apply rounded-lg border border-slate-700 hover:border-slate-500 text-slate-200 px-3 py-1.5 text-sm cursor-pointer; }
+  .preset { @apply w-full text-left rounded-xl border border-slate-800 bg-slate-950/60 hover:border-teal-500/60 p-3 disabled:opacity-50 cursor-pointer transition; }
+  .pill { @apply rounded-full border border-slate-700 px-3 py-1 text-sm text-slate-300 hover:border-slate-500 cursor-pointer; }
+  .pill-on { @apply bg-slate-800 border-teal-400 text-teal-300; }
+  .tab { @apply rounded-lg px-3 py-1.5 text-sm text-slate-400 hover:text-slate-100 cursor-pointer; }
+  .tab-on { @apply bg-slate-800 text-teal-300; }
+}
+
+.leaflet-container { background: #0d1233; font-family: inherit; }
+.leaflet-tooltip { background: #141b45; color: #e2e8f0; border: 1px solid #363d78; border-radius: 8px; font-size: 12px; line-height: 1.45; }
+.leaflet-tooltip-top:before { border-top-color: #363d78; }
+.leaflet-control-attribution { background: rgba(2, 6, 23, 0.75) !important; color: #94a3b8 !important; }
+.leaflet-control-attribution a { color: #5eead4 !important; }
+
+.osm-dark { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85) saturate(0.5); }
